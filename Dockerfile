@@ -96,6 +96,7 @@ COPY --from=build --chown=node:node /app/dist ./dist
 COPY --chown=node:node ./content/pages/lexikon ./content/pages/lexikon
 COPY --chown=node:node ./content/pages/kontakt.mdx ./content/pages/kontakt.mdx
 COPY --chown=node:node ./content/pages/werkverzeichnis/wab.mdx ./content/pages/werkverzeichnis/wab.mdx
+COPY --chown=node:node ./content/pages/forschung/chronologie-datenbank.mdx ./content/pages/forschung/chronologie-datenbank.mdx
 
 # these html snippets need to be available at runtime. TODO: different folder structure
 COPY --chown=node:node ./src/edition/facs ./src/edition/facs
