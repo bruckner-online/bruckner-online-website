@@ -16,6 +16,7 @@ export async function getStaticPaths() {
 			!page.slug.startsWith("lexikon/") &&
 			!page.slug.startsWith("forschung/kopisten/") &&
 			page.slug !== "werkverzeichnis/wab" &&
+			page.slug !== "forschung/chronologie-datenbank" &&
 			page.slug !== "kontakt"
 		);
 	});
