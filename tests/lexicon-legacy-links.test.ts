@@ -22,6 +22,10 @@ void test("page ids of the previous site resolve to current pages", () => {
 		["http://www.bruckner-online.at/?page_id=1928", "/forschung/chronologie-datenbank"],
 		["http://www.bruckner-online.at/?page_id=1913", "/anton-bruckner-2024"],
 		["http://www.bruckner-online.at/?page_id=1433&amp;id=d1e5394", "/lexikon/artikel/d1e5394"],
+		[
+			"http://www.bruckner-online.at/?page_id=2002&amp;ABCD=189501265",
+			"/forschung/chronologie-datenbank?ABCD=189501265",
+		],
 	] as const) {
 		assert.equal(
 			rewriteLegacyLinks(`<a href="${href}" class="externalLink">Text</a>`),
@@ -36,6 +40,10 @@ void test("legacy URL schemes resolve directly to current pages", () => {
 		["http://www.bruckner-online.at/miradorDrucke.php?WAB=WAB084_1", "/erstdrucke?wabId=WAB084_1"],
 		["http://www.bruckner-online.at/miradorAGA.php?AGA=AGA02", "/aga?aga=AGA02"],
 		["https://bruckner-online.at/ABLO_e946c3049", "/lexikon/artikel/e946c3049"],
+		[
+			"https://www.bruckner-online.at/ABCD-189501265",
+			"/forschung/chronologie-datenbank?ABCD=189501265",
+		],
 	] as const) {
 		assert.equal(
 			rewriteLegacyLinks(`<a href="${href}">Text</a>`),

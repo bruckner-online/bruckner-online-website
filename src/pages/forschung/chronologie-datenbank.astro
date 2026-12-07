@@ -1,8 +1,11 @@
 ---
+import Embed from "@/components/content/embed.astro";
 import { defaultLocale, type Locale } from "@/config/i18n.config";
 import ChronikLayout from "@/layouts/chronik-layout.astro";
 import PageLayout from "@/layouts/page-layout.astro";
 import { readPage } from "@/lib/content/page";
+
+export const prerender = false;
 
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
 
@@ -10,6 +13,13 @@ const { page, Content } = await readPage("forschung/chronologie-datenbank", loca
 
 const documentTitle = page.title;
 const { title, image } = page;
+
+/** Entry id, e.g. from permalinks like `/ABCD-189501265` cited in the database itself. */
+const entryId = Astro.url.searchParams.get("ABCD");
+
+const abcdEndpoint = entryId
+	? `https://abcd.acdh-dev.oeaw.ac.at/${encodeURIComponent(entryId)}`
+	: "https://abcd.acdh-dev.oeaw.ac.at/";
 ---
 
 <PageLayout locale={locale} title={documentTitle}>
@@ -17,5 +27,6 @@ const { title, image } = page;
 		<div class="prose">
 			<Content />
 		</div>
+		<Embed caption="Anton Bruckner Chronologie Datenbank" href={abcdEndpoint} />
 	</ChronikLayout>
 </PageLayout>
