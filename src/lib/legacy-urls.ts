@@ -12,6 +12,11 @@ export function resolveLegacyUrl(url: URL): string | null {
 		return `/werkverzeichnis/wab?WAB=${url.pathname.replace("/", "")}`;
 	}
 
+	const abcd = /^\/ABCD-(\d+)\/?$/i.exec(url.pathname);
+	if (abcd != null) {
+		return `/forschung/chronologie-datenbank?ABCD=${abcd[1]!}`;
+	}
+
 	if (url.pathname.includes("ABLO_")) {
 		return `/lexikon/artikel/${url.pathname.replace("/ABLO_", "")}`;
 	}
@@ -36,6 +41,11 @@ export function resolveLegacyPageId(params: URLSearchParams): string | null {
 	const id = params.get("id");
 	if (pageId === "1433" && id) {
 		return `/lexikon/artikel/${encodeURIComponent(id)}`;
+	}
+	// The chronology database page took the entry id as a separate parameter.
+	const abcd = params.get("ABCD");
+	if (pageId === "2002" && abcd) {
+		return `/forschung/chronologie-datenbank?ABCD=${encodeURIComponent(abcd)}`;
 	}
 	return pageId ? (pages[pageId] ?? null) : null;
 }
