@@ -50,6 +50,22 @@ test("dropdowns open exclusively and close on outside interaction", async ({ pag
 	await expect(bruckner).toHaveAttribute("aria-expanded", "false");
 });
 
+test("dropdowns close when clicking inside an embedded iframe", async ({ page }) => {
+	await page.goto("/lexikon");
+	await page.evaluate(() => {
+		const iframe = document.createElement("iframe");
+		iframe.title = "Embedded";
+		iframe.srcdoc = "<button>Inside</button>";
+		document.querySelector("main")?.prepend(iframe);
+	});
+	const header = page.locator("header");
+	const project = header.getByRole("button", { name: "Projekt", exact: true });
+	await project.click();
+	await expect(project).toHaveAttribute("aria-expanded", "true");
+	await page.frameLocator('iframe[title="Embedded"]').getByRole("button").click();
+	await expect(project).toHaveAttribute("aria-expanded", "false");
+});
+
 test("menus are closed when returning via the back/forward cache", async ({
 	browser: defaultBrowser,
 }) => {

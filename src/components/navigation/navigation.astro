@@ -158,6 +158,22 @@ const { class: className, label } = Astro.props;
 				{ signal },
 			);
 
+			/**
+			 * Pointer events inside an iframe never reach this document, but clicking into one
+			 * blurs the window and moves focus to the iframe element.
+			 */
+			window.addEventListener(
+				"blur",
+				() => {
+					setTimeout(() => {
+						if (current != null && document.activeElement instanceof HTMLIFrameElement) {
+							closeMenu(current);
+						}
+					}, 0);
+				},
+				{ signal },
+			);
+
 			/** Pages restored from the back/forward cache keep their state. */
 			window.addEventListener(
 				"pagehide",
