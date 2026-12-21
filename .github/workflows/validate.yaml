@@ -21,7 +21,6 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        node-version: [26.x]
         os: [ubuntu-24.04]
 
     env:
@@ -44,10 +43,11 @@ jobs:
       - name: Build bruckner-kopisten site
         uses: ./.github/actions/bruckner-kopisten
 
-      - name: Install pnpm and node.js ${{ matrix.node-version }}
+      # installs pnpm and node.js from `devEngines`.
+      - name: Install pnpm and node.js
+        id: setup
         uses: pnpm/setup@v3
         with:
-          runtime: node@${{ matrix.node-version }}
           cache: true
           install: false
 
@@ -55,8 +55,9 @@ jobs:
         uses: actions/cache@v6
         with:
           path: node_modules/.astro/
-          key: ${{ runner.os }}-astro-${{ matrix.node-version }}-${{ github.run_id }}
-          restore-keys: ${{ runner.os }}-astro-${{ matrix.node-version }}
+          key:
+            ${{ runner.os }}-astro-${{ steps.setup.outputs.runtime-version }}-${{ github.run_id }}
+          restore-keys: ${{ runner.os }}-astro-${{ steps.setup.outputs.runtime-version }}
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile

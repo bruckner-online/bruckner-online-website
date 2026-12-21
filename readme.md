@@ -78,8 +78,8 @@ Its generated files retain their existing locations in `src/edition/`, `src/data
 
 ## Getting started
 
-Requirements: Node.js 26, pnpm (the version specified in `package.json`), and Docker for generating
-Kopisten edition data.
+Requirements: Node.js 26.15.1 or later, pnpm (the version specified in `package.json`), and Docker
+for generating Kopisten edition data.
 
 ```sh
 pnpm install
