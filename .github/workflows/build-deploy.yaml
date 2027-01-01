@@ -147,10 +147,6 @@ jobs:
             "PUBLIC_TYPESENSE_PORT=${{ vars.PUBLIC_TYPESENSE_PORT }}"
             "PUBLIC_TYPESENSE_PROTOCOL=${{ vars.PUBLIC_TYPESENSE_PROTOCOL }}"
             "PUBLIC_TYPESENSE_SEARCH_API_KEY=${{ vars.PUBLIC_TYPESENSE_SEARCH_API_KEY }}"
-          secrets: |
-            "KEYSTATIC_GITHUB_CLIENT_ID=${{ secrets.K8S_SECRET_KEYSTATIC_GITHUB_CLIENT_ID }}"
-            "KEYSTATIC_GITHUB_CLIENT_SECRET=${{ secrets.K8S_SECRET_KEYSTATIC_GITHUB_CLIENT_SECRET }}"
-            "KEYSTATIC_SECRET=${{ secrets.K8S_SECRET_KEYSTATIC_SECRET }}"
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
