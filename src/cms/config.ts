@@ -31,7 +31,7 @@ const text = {
 	linkCollections: ["pages", "media"],
 } as const;
 
-const audioPlayer = block({
+export const audioPlayer = block({
 	label: "Audio player",
 	fields: {
 		tracks: fields.array(
@@ -92,7 +92,7 @@ const organisation = block({
 
 const transkriptionsTool = block({ label: "Transkribus tool", fields: {} });
 
-const video = block({
+export const video = block({
 	label: "Video",
 	fields: {
 		provider: fields.select({
