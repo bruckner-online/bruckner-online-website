@@ -11,8 +11,11 @@ export function isValidLocale(value: string): value is Locale {
 	return locales.includes(value as Locale);
 }
 
-export type IntlMessages = typeof de & { metadata: typeof metadataDe };
+/** Optional fields are missing in the file when they are empty, and must not change the type. */
+type Metadata = Omit<typeof metadataDe, "twitter"> & { twitter?: string };
+
+export type IntlMessages = typeof de & { metadata: Metadata };
 
 export interface Translations extends Record<Locale, IntlMessages> {
-	de: typeof de & { metadata: typeof metadataDe };
+	de: IntlMessages;
 }

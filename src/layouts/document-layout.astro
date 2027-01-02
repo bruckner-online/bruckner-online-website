@@ -113,7 +113,7 @@ const googleSiteVerification = env.PUBLIC_GOOGLE_SITE_VERIFICATION;
 		<meta property="og:type" content="website" />
 
 		<meta name="twitter:card" content="summary_large_image" />
-		{"twitter" in metadata && isNonEmptyString(metadata.twitter) ? (
+		{isNonEmptyString(metadata.twitter) ? (
 			<>
 				<meta name="twitter:site" content={metadata.twitter} />
 				<meta name="twitter:creator" content={metadata.twitter} />

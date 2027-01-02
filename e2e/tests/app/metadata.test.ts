@@ -1,4 +1,4 @@
-import { createUrl } from "@acdh-oeaw/lib";
+import { createUrl, isNonEmptyString } from "@acdh-oeaw/lib";
 
 import { defaultLocale } from "@/config/i18n.config";
 import { escape } from "@/lib/safe-json-ld-replacer";
@@ -45,11 +45,21 @@ test("should set page metadata", async ({ createIndexPage }) => {
 	const twCard = page.locator('meta[name="twitter:card"]');
 	await expect(twCard).toHaveAttribute("content", "summary_large_image");
 
+	/** Optional in the cms, and without it there are no elements. */
+	const twitter = [i18n.t("metadata").twitter].filter((handle) => {
+		return isNonEmptyString(handle);
+	});
+	const getContent = (elements: Array<Element>) => {
+		return elements.map((element) => {
+			return element.getAttribute("content");
+		});
+	};
+
 	const twCreator = page.locator('meta[name="twitter:creator"]');
-	await expect(twCreator).toHaveAttribute("content", i18n.t("metadata.twitter"));
+	expect(await twCreator.evaluateAll(getContent)).toEqual(twitter);
 
 	const twSite = page.locator('meta[name="twitter:site"]');
-	await expect(twSite).toHaveAttribute("content", i18n.t("metadata.twitter"));
+	expect(await twSite.evaluateAll(getContent)).toEqual(twitter);
 
 	// const googleSiteVerification = page.locator('meta[name="google-site-verification"]');
 	// await expect(googleSiteVerification).toHaveAttribute("content", "");
