@@ -24,9 +24,7 @@ const { content } = Astro.locals;
 const navigation = await content.singleton("navigation");
 assert(navigation, "Missing navigation.");
 const paths = await getPaths(content, getPageIds(navigation));
-/** Previews show the same page as the public website. */
-const pathname = Astro.url.pathname.replace(/^\/preview(?=\/|$)/, "");
-const entries = normalizeNavigation(navigation, pathname, paths);
+const entries = normalizeNavigation(navigation, Astro.url.pathname, paths);
 ---
 
 <header class="border-b border-brand-red bg-white text-[#333]">

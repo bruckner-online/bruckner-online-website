@@ -24,7 +24,7 @@ const required = [v.minLength<string, 1>(1)];
 const atLeastOne = [v.minLength<Array<any>, 1>(1)];
 
 /** First segments of urls which belong to the cms, or to error pages. */
-const reservedSegments = new Set(["404", "500", "admin", "api", "media", "preview"]);
+const reservedSegments = new Set(["404", "500", "admin", "api", "media"]);
 
 const text = {
 	marks: ["bold", "italic", "strike", "code", "superscript", "subscript", "link"],
@@ -176,14 +176,12 @@ const navigationMenu = block({
 });
 
 export const config = defineConfig({
-	/** Uploads do not need a deployment. Files are part of the next one, e.g. when the page which uses them is published. */
+	/** Uploads do not need a deployment. */
 	commitMessage({ action, label }) {
 		const message = `content: ${action} ${label}`;
 
 		return action === "upload" ? `${message} [skip ci]` : message;
 	},
-	/** Most pages are prerendered, and cannot show drafts, see `src/pages/preview/[...path].astro`. */
-	previewPath: "/preview",
 	collections: {
 		pages: collection({
 			label: "Pages",

@@ -18,6 +18,8 @@ import { assert } from "@acdh-oeaw/lib";
 
 import { config } from "@/cms/config";
 import { withLastKnownRevision } from "@/cms/fallback-storage";
+import { createImageService } from "@/cms/images";
+import { withShippedContent } from "@/cms/shipped-content";
 import { env } from "@/config/env.config";
 
 function createClient() {
@@ -56,7 +58,7 @@ const remoteStorage =
 	client != null
 		? withLastKnownRevision(
 				createGitHubStorage({
-					client,
+					client: withShippedContent(client),
 					branch,
 					/** Drafts are in branches too, and must not be shared with the public website when testing another branch. */
 					branchPrefix: branch === "main" ? undefined : `cms-${branch.replaceAll("/", "-")}/`,
@@ -65,8 +67,8 @@ const remoteStorage =
 		: undefined;
 
 /**
- * Announces changes which were pushed to github directly, instead of published in the admin ui. Without it, pages which
- * are rendered on request can show the previous version until their cache expires.
+ * Announces changes which were pushed to github directly, instead of published in the admin ui. Without it, these
+ * are only visible after a deployment.
  */
 const webhooks =
 	remoteStorage != null && env.CMS_GITHUB_WEBHOOK_SECRET != null
@@ -111,5 +113,6 @@ export const cms = createCms({
 	baseUrl: env.PUBLIC_APP_BASE_URL,
 	storage: remoteStorage ?? createFilesystemStorage({ root: process.cwd() }),
 	auth: createAuth,
+	images: createImageService(),
 	webhooks,
 });

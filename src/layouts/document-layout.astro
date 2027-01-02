@@ -28,7 +28,8 @@ const { t } = await createI18n(locale);
 
 const metadata = t("metadata");
 
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+/** Pages are available with, and without, trailing slash. The sitemap has the urls with trailing slash. */
+const canonicalUrl = new URL(Astro.url.pathname.replace(/\/?$/, "/"), Astro.site);
 const manifestUrl = "/manifest.webmanifest";
 const openGraphImageUrl = new URL("/opengraph-image.png", Astro.site);
 const sitemapUrl = "/sitemap-index.xml";
