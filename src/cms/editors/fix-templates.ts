@@ -5,7 +5,7 @@
  * `content`. While the text editor has focus, react visits all nodes in it before every update, but cannot get back from
  * the content to the template, because a document fragment has no parent.
  *
- * TODO: Remove when this is fixed in `react-aria`, or `@acdh-oeaw/cms`. Versions up to 0.10 are affected.
+ * TODO: Remove when updating to a version of `@acdh-oeaw/cms` with https://github.com/acdh-oeaw/cms/pull/168.
  */
 if (typeof HTMLTemplateElement !== "undefined") {
 	const descriptor = Object.getOwnPropertyDescriptor(HTMLTemplateElement.prototype, "content");

@@ -53,18 +53,46 @@ export function AudioPlayerPreview() {
 	);
 }
 
+const topLayerAttribute = "data-react-aria-top-layer";
+
 /**
  * Choosing a file freezes the browser otherwise: an open list hides everything else from screen readers with attributes,
  * also the paragraphs around this form. The text editor reverts these by rendering the paragraphs again, which are then
  * hidden again, and so on. Lists ignore elements with this attribute.
  *
- * TODO: Remove when this is fixed in `@acdh-oeaw/cms`. Versions up to 0.10 are affected.
+ * Only set while a field with a list has focus, because the forms of footnotes, and icon links, cannot be closed with it.
+ *
+ * TODO: Remove when updating to a version of `@acdh-oeaw/cms` with https://github.com/acdh-oeaw/cms/pull/168.
  */
 function useListInTextEditor() {
 	const ref = useRef<HTMLDivElement>(null);
 
 	useEffect(() => {
-		ref.current?.closest(".ProseMirror")?.setAttribute("data-react-aria-top-layer", "true");
+		const form = ref.current;
+		const editor = form?.closest(".ProseMirror");
+
+		if (form == null || editor == null) {
+			return;
+		}
+
+		function onFocusIn(event: FocusEvent) {
+			if (event.target instanceof Element && event.target.getAttribute("role") === "combobox") {
+				editor?.setAttribute(topLayerAttribute, "true");
+			}
+		}
+
+		function onFocusOut() {
+			editor?.removeAttribute(topLayerAttribute);
+		}
+
+		form.addEventListener("focusin", onFocusIn);
+		form.addEventListener("focusout", onFocusOut);
+
+		return () => {
+			form.removeEventListener("focusin", onFocusIn);
+			form.removeEventListener("focusout", onFocusOut);
+			onFocusOut();
+		};
 	}, []);
 
 	return ref;
