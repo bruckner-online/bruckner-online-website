@@ -17,6 +17,9 @@ jobs:
     name: Validate
     runs-on: ${{ matrix.os }}
     timeout-minutes: 60
+    permissions:
+      actions: read
+      contents: read
 
     strategy:
       fail-fast: true
@@ -39,6 +42,30 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+
+      # e2e tests expect specific texts, which editors can change in the cms. to not block publishing,
+      # skip them when only content changed since the last successful run on the main branch. comparing
+      # with the previous commit would not be enough, because its e2e tests may have failed, or may
+      # have been cancelled.
+      - name: Check if e2e tests are needed
+        id: changes
+        env:
+          GH_TOKEN: "${{ github.token }}"
+        run: |
+          E2E="true"
+
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            BASE="$(gh run list --workflow validate.yaml --branch "$GITHUB_REF_NAME" --event push --status success --limit 1 --json headSha --jq '.[0].headSha // ""' || true)"
+
+            if [ -n "$BASE" ] && git fetch --depth=1 origin "$BASE" && FILES="$(git diff --name-only --no-renames "$BASE" HEAD)"; then
+              if [ -n "$FILES" ] && ! grep --quiet --invert-match '^"\?content/' <<< "$FILES"; then
+                E2E="false"
+              fi
+            fi
+          fi
+
+          echo "Run e2e tests: $E2E (compared with: ${BASE:-none})"
+          echo "e2e=$E2E" >> "$GITHUB_OUTPUT"
 
       - name: Build bruckner-kopisten site
         uses: ./.github/actions/bruckner-kopisten
@@ -82,16 +109,18 @@ jobs:
         run: pnpm run test:unit
 
       - name: Install playwright browsers
+        if: ${{ steps.changes.outputs.e2e == 'true' }}
         run: pnpm run test:e2e:install
 
       - name: Build app
         run: pnpm run build
 
       - name: Run e2e tests
+        if: ${{ steps.changes.outputs.e2e == 'true' }}
         run: pnpm run test:e2e
 
       - uses: actions/upload-artifact@v7
-        if: always()
+        if: ${{ always() && steps.changes.outputs.e2e == 'true' }}
         with:
           name: playwright-report
           path: playwright-report/
