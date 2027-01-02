@@ -112,10 +112,6 @@
 		"all-fields": "in allen Feldern",
 		"headings": "Artikelüberschrift"
 	},
-	"Mdx": {
-		"FootnoteBackLabel": "Zurück zu Referenz {reference}",
-		"Footnotes": "Fußnoten"
-	},
 	"MobileNavToggle": {
 		"label": "Navigationsmenü öffnen"
 	},

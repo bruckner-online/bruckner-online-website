@@ -1,13 +1,14 @@
-import mdx from "@astrojs/mdx";
+import { cms } from "@acdh-oeaw/cms/astro";
 import node from "@astrojs/node";
 import react from "@astrojs/react";
 import sitemap from "@astrojs/sitemap";
 import solidJs from "@astrojs/solid-js";
-import keystatic from "@keystatic/astro";
 import tailwindcss from "@tailwindcss/vite";
 import icon from "astro-icon";
 import { defineConfig, memoryCache } from "astro/config";
 import { loadEnv } from "vite";
+
+import { staticMedia } from "./src/cms/static-media.ts";
 
 const env = loadEnv(import.meta.env.MODE, process.cwd(), "");
 
@@ -43,6 +44,8 @@ export default defineConfig({
 		],
 	},
 	adapter: node({
+		/** Uploads in the cms are limited to 20 mb. */
+		bodySizeLimit: 20 * 1024 * 1024,
 		mode: "standalone",
 	}),
 	base: env.PUBLIC_APP_BASE_PATH,
@@ -81,19 +84,30 @@ export default defineConfig({
 				],
 			},
 		}),
-		keystatic(),
-		mdx(),
+		/** Only needed for the admin ui of the cms. All other components use solid. */
 		react({
-			include: [/\/(content|keystatic)\/.*\.[jt]sx?$/],
+			include: [/\/@acdh-oeaw\/cms\/.+\.[jt]sx?$/],
 		}),
 		solidJs({
-			exclude: ["**/content/**", "**/keystatic/**"],
+			exclude: ["**/@acdh-oeaw/cms/**"],
 		}),
-		sitemap(),
+		cms({
+			brand: { name: "Bruckner Online" },
+			config: "./src/cms/config.ts",
+			server: "./src/cms/server.ts",
+		}),
+		staticMedia(),
+		sitemap({
+			/** The sitemap includes all static routes, i.e. also those the cms adds. */
+			filter(page) {
+				return !/^\/admin(?:\/|$)/.test(new URL(page).pathname);
+			},
+		}),
 	],
 	redirects: {
-		"/admin": {
-			destination: "/keystatic",
+		/** Bookmarks of the previous cms. */
+		"/keystatic": {
+			destination: "/admin",
 			status: 307,
 		},
 		"/ablo": {
@@ -118,8 +132,8 @@ export default defineConfig({
 	},
 	/**
 	 * Astro only trusts the `Host` and `X-Forwarded-*` headers for allowed domains, and otherwise
-	 * builds request urls with `localhost`. Keystatic needs the public origin, e.g. for the GitHub
-	 * OAuth callback url.
+	 * builds request urls with `localhost`. This would break the origin check for
+	 * form submissions, and for changes in the cms.
 	 */
 	security: {
 		allowedDomains:

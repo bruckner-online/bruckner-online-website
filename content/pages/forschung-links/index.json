@@ -1,0 +1,97 @@
+{
+	"title": "Links",
+	"path": "forschung/links",
+	"image": "startseite-1-824dc1",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Anton Bruckner Institut Linz (ABIL)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.abil.at/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Anton Bruckner in der Pertrucci Music Library (IMSLP)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://imslp.org/wiki/Category:Bruckner,_Anton"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Bruckner Society of Amerika",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.brucknersocietyamerica.org/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "www.antonbruckner.at",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.antonbruckner.at"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Bruckner Orchester Linz",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.bruckner-orchester.at/de/"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

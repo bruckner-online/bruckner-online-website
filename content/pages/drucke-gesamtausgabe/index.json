@@ -1,0 +1,4609 @@
+{
+	"title": "Anton Bruckner Gesamtausgabe",
+	"path": "drucke/gesamtausgabe",
+	"image": "drucke-gesamtausgabe-0b7fbf",
+	"stripedTables": true,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Bis zum Beginn der "
+					},
+					{
+						"type": "text",
+						"text": "Anton Bruckner Gesamtausgabe",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (auch als "
+					},
+					{
+						"type": "text",
+						"text": "Neue Gesamtausgabe",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " [NGA] bezeichnet) erschienen elf Bände in der “Zwischen-Edition Wiesbaden“ (Leopold Nowak). Es handelte sich um Nachdrucke, daneben auch um die Ausgabe der "
+					},
+					{
+						"type": "text",
+						"text": "Dritten Symphonie",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in der zweiten Fassung. 1952, also bereits parallel zur Anton Bruckner Gesamtausgabe, wurde das Unternehmen beendet. In der Zwischenzeit hatte auch der Verlag Breitkopf & Härtel in Leipzig einige Nachdrucke vorgenommen. 1951 erschien die "
+					},
+					{
+						"type": "text",
+						"text": "Fünfte Symphonie",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " als erster Band in der von Nowak betreuten neuen Gesamtausgabe in verkleinertem Format im wiedererrichteten Musikwissenschaftlichen Verlag in Wien. Die Revisionsberichte wurden als eigene Bände geplant. Bis auf wenige Ausnahmen gab auch Nowak die einzelnen Werke selbst heraus. Die Leitlinie des Unternehmens, im ersten Prospekt prägnant formuliert, hieß: „Unbedingt zuverlässige Notentexte, Mitteilung aller erreichbaren Skizzen, Vorstufen, Abweichungen und Fassungen“. So wurden eine Reihe neuer Quellen eingearbeitet und die Fassungen differenziert. Die "
+					},
+					{
+						"type": "text",
+						"text": "Dritte Symphonie",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " z. B. liegt nun in drei Fassungen vor, das "
+					},
+					{
+						"type": "text",
+						"text": "Adagio Nr. 2",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " von 1876 zusätzlich in einer eigenen Ausgabe. Das Gesamtwerk Bruckners (inkl. der Briefe) ist mittlerweile vollständig veröffentlicht, die Revisionsberichte hingegen fehlen noch zum Teil. Seit 2016 gibt der Musikwissenschaftliche Verlag Wien die "
+					},
+					{
+						"type": "text",
+						"text": "Neue Anton Bruckner Gesamtausgabe",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (NABG) heraus."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Für weitergehende Informationen siehe den Artikel “"
+					},
+					{
+						"type": "text",
+						"text": "Gesamtausgaben",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "/lexikon/artikel/d1e5450"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "” im Anton Bruckner Lexikon-online."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Notenbände und Revisionsberichte",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (RB; iN: im Notenband)"
+					}
+				]
+			},
+			{
+				"type": "table",
+				"content": [
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Jahr"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Band"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "RB"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Titel"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Bearbeiter [, RB]"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1951"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 9"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2001"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "9. Symphonie"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Benjamin G. Cohrs"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 5"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1985"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "5. Symphonie"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1952"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 6"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1986"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "6. Symphonie"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1953"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 4/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "4. Symphonie, 2. Fassung 1878"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 1/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN B 1/1A"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1. Symphonie, Linzer Fassung 1866"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Wolfgang Grandjean"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1954"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 7"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2003"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "7. Symphonie"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Rüdiger Bornhöft"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1955"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 8/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2014"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "8. Symphonie, 2. Fassung 1890"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 13/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1956"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Streichquartett c-Moll 1861/62"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1957"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 16"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1999"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Messe d-Moll"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Rüdiger Bornhöft"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1959"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 3/3"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1997"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "3. Symphonie, 3. Fassung 1889"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak,Thomas Röder"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 17/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Messe e-Moll, 2. Fassung 1882"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1960"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 18"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2004"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Messe f-Moll"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1962"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 19"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Te Deum"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1963"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 13/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Streichquintett mit Intermezzo"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1964"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 20/6"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2002"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Psalm 150"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Franz Grasberger, Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1965"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 2/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2. Symphonie, 2. Fassung 1877"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1966"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 14"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2000"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Requiem"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Rüdiger Bornhöft"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1968"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 11"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1981"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Symphonie d-moll „Nullte”"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1972"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 8/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2014"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "8. Symphonie, 1. Fassung 1887"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1973"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 10"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1982"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Symphonie F-Moll Fassung 1863"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1975"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 4/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "4. Symphonie, 1. Fassung 1874"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 15"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1977"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Missa solemnis in B"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1977"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 17/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Messe e-Moll, 1. Fassung 1866"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 3/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1997"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "3. Symphonie, 1. Fassung 1873"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Thomas Röder"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1980"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "zu B3/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Adagio Nr. 2 zur 3. Symphonie"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 1/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1. Symphonie, Wiener Fassung 1890/91"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Günter Brosche"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1981"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "zu B 4/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Finale 1878 zur 4. Symphonie"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 3/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1997"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "3. Symphonie, 2. Fassung 1877"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Thomas Röder"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1984"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 21"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1984"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Kleine Kirchenmusikwerke"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Hans Bauernfeind, Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1985"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 12/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Rondo c-Moll für Streichquartett"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1987"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 22/1-8"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Kantaten und Chorwerke I. und II."
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Franz Burkhart, Rudolf Führer, Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1988"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 12/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Werke für Klavier zu zwei Händen"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Walburga Litschauer"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1994"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "zu B 9"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "9. Symphonie, Finale-Fragment"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "John A. Phillips"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 12/3"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Werke für Klavier zu vier Händen"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Walburga Litschauer"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1995"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "zu B1/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1. Symphonie, Fragment der ursprünglichen Fassung des Adagio und ältere Scherzo- Komposition"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Wolfgang Grandjean"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 12/7"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Abendklänge für Violine und Klavier"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Walburga Litschauer"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1996"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "zu B 9"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "9. Symphonie, Finale-Fragment, Faksimile-Band"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "John A. Phillips"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 12/4"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Vier Orchesterstücke"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Hans Jancik, Rüdiger Bornhöft"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 12/5"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Ouvertüre g-Moll"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Hans Jancik, Rüdiger Bornhöft"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 12/8"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Marsch Es-Dur"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Rüdiger Bornhöft"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 20/4"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2002"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Psalm 146"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 20/5"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2002"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Psalm 112"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1996/97"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 20/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2002"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Psalm 114"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 20/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2002"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Psalm 22"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 20/3"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2002"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Magnificat"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1997"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 23/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "iN"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Lieder für Gesang und Klavier"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Angela Pachovsky"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1998"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 9/2-Q"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "9. Symphonie, Studienband zum 2. Satz: Entwürfe, älteres Trio"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Benjamin G. Cohrs"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 24/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Briefe 1852-1886"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Andrea Harrandt, Otto Schneider"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1999"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 13/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1956"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Streichquartett c-Moll 1861/62 (2. Auflage)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 14"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2000"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Requiem, Neuausgabe"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Leopold Nowak, Rüdiger Bornhöft"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 12/6"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2001"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Werke für Orgel"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Erwin Horn"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2000"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 9"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2001"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "9. Symphonie, Neuausgabe"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Benjamin Gunnar Cohrs"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2001"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 23/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Weltliche Chorwerke"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Angela Pachovsky, Anton Reinthaler"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2002"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 9/4"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "9. Symphonie, Finale, Dokumentation des Fragments"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "John A. Phillips"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2003"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 24/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Briefe 1887-1896"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Andrea Harrandt, Otto Schneider"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2004"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 4/3"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "4. Symphonie, 3. Fassung 1888"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Benjamin M. Korstvedt"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2005"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 2/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2. Symphonie, 1. Fassung 1872"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "William Carragan"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 18"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2004"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Messe f-moll, Neuausgabe"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Paul Hawkshaw"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2007"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 13/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Streichquintett / Intermezzo, Neuausgabe"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Gerold Gruber"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 2/2"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2. Symphonie, 2. Fassung 1877"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "William Carragan"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2009"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 24/1"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Briefe 1852-1886 (2. Auflage)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Andrea Harrandt, Otto Schneider"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "2014"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "B 25"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "“Kitzler-Studienbuch”: Anton Bruckners Studien in Harmonie- und Instrumentationslehre bei Otto Kitzler (1861-63)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Paul Hawkshaw und Erich Wolfgang Partsch"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

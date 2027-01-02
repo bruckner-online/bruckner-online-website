@@ -1,0 +1,568 @@
+{
+	"title": "Anton Bruckner 2024",
+	"path": "anton-bruckner-2024",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Aktivitäten im Jubiläumsjahr",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Am 4. September 2024 jährt sich zum 200. Mal der Geburtstag des bedeutenden österreichischen Komponisten Anton Bruckner (1824-1896). Dieses Jubiläum nimmt die Österreichische Akademie der Wissenschaften zum Anlass für verschiedene Veranstaltungen."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "10.-12. April 2024",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Internationales Symposion",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "der Akademie der Wissenschaften",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Bruckner-Aspekte: 200 Jahre Bruckner – 100 Jahre Bruckner-Forschung."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Mittwoch, 10. April 2024",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " – "
+					},
+					{
+						"type": "text",
+						"text": "19 Uhr",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Jubiläumskonzert im historischen Festsaal der Akademie der Wissenschaften",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Zwei Fanfaren über Werke Anton Bruckners von Vinzenz Goller. Ausführende: Blechbläser:innen-Kammermusikensemble "
+					},
+					{
+						"type": "text",
+						"text": "BrassAdventure",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " der Universität für Musik und darstellende Kunst Wien."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Symphonie Nr. 7 E-Dur in einer Bearbeitung für groß besetztes Kammerensemble von Hanns Eisler, Erwin Stein und Karl Rankl."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Ausführende: Musiker:innen des Bruckner Orchester Linz."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Samstag, 7. September 2024",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "09.30 Uhr",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ": "
+					},
+					{
+						"type": "text",
+						"text": "Festgottesdienst in der Jesuitenkirche Wien",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Messe in e-Moll, Ausführende: „Chorvereinigung St. Augustin“ unter der Leitung von Andreas Pixner"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Zelebranten: Seine Eminenz Kardinal Christoph Schönborn, Erzbischof von Wien und Propst Johann Holzinger von St. Florian, Generalabt der Augustiner-Chorherren."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Präsentation des neuen, gedruckten "
+					},
+					{
+						"type": "text",
+						"text": "Werkverzeichnis Anton Bruckner",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/werkverzeichnis-gedrucktes-werkverzeichnis"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "11-18 Uhr: Campusfestival im Arkadenhof der Akademie der Wissenschaften",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Grätzlfest für die Wiener Bevölkerung mit Bewirtung, Musik- und Kinderprogramm"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Vorläufiges Programm",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "11.00-12.00 Uhr "
+					},
+					{
+						"type": "text",
+						"text": "Musikverein Kremsmünster",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.mvkremsmuenster.at/"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "12.00-12.30 Uhr "
+					},
+					{
+						"type": "text",
+						"text": "Bachl Chor",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.bachlchor.at/"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "12.30-13.30 Uhr "
+					},
+					{
+						"type": "text",
+						"text": "Musikverein Kremsmünster",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.mvkremsmuenster.at/"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "13.30-14.00 Uhr "
+					},
+					{
+						"type": "text",
+						"text": "Andorfer Chöre",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://andorferchoere.at/"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "14.00-15.00 Uhr "
+					},
+					{
+						"type": "text",
+						"text": "Musikverein St. Florian",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.mv-stflorian.at/index.html"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "15.00-15.30 Uhr "
+					},
+					{
+						"type": "text",
+						"text": "Camerata Garstina",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.chvooe.at/chvooe/mitgliedschoere/5051-camerata-garstina"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "15.30-16.00 Uhr "
+					},
+					{
+						"type": "text",
+						"text": "Musikverein St. Florian",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.mv-stflorian.at/index.html"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "16.00-16.30 Uhr Chor der ÖAW"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "16.30-18.00 Uhr "
+					},
+					{
+						"type": "text",
+						"text": "Blaskapelle der Boku Wien",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://blaskapelle.boku.ac.at/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Veranstaltung findet in Kooperation mit dem "
+					},
+					{
+						"type": "text",
+						"text": "Remasuri Straßenfest",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in der Wollzeile (Wien) statt."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Donnerstag, 21. November 2024 – 18 Uhr"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Leibniz Lecture im Rahmen der Akademievorlesungen",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Prof.em. Dr. Jürgen Stolzenberg, Institut für Philosophie der Universität Halle:"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Zur Religion in Bruckners Neunter Symphonie"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Österreichische Akademie der Wissenschaften, Seminarraum am Arkadenhof"
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "anton bruckner 2024 in Oberösterreich",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Oberösterreich war Anton Bruckners Heimat. In ­Ansfelden wurde er 1824 geboren, im Stift des Nachbarortes St. Florian musikalisch sozialisiert, gefördert und ausgebildet. In Linz entwickelte er sich zum umjubelten Orgelimprovisator und zu einem ­Komponisten mit unverwechselbarer Tonsprache. Hier erklingt seine Musik heute im renommierten Konzerthaus, das seinen Namen trägt, hier spielt sie das nach ihm benannte Orchester und hier lehrt und erforscht sie eine Universität, deren Namensgeber er ist."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Sein runder Geburtstag ist willkommener Anlass, gemeinsam oberösterreichische Kultur in ihrer ganzen Vielfalt zu präsentieren, was in zahlreichen Projekten rund um Bruckner seinen Ausdruck finden wird, auf Plätzen und an Orten, in Dörfern und Städten, überall in Oberösterreich."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "www.anton-bruckner-2024.at",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.anton-bruckner-2024.at/"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

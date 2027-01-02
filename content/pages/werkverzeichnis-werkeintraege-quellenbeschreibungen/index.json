@@ -1,0 +1,839 @@
+{
+	"title": "Werkeinträge / Quellenbeschreibungen",
+	"path": "werkverzeichnis/werkeintraege-quellenbeschreibungen",
+	"stripedTables": true,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Werkeinträge",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "table",
+				"content": [
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "WAB-Nr."
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Werktitel"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Gattung"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "NGA"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Autor"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Widmung (Empfänger und Text)"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Komposition"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Besetzung"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Tonart"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Tempoangabe"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Textincipit"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Notenincipit"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Liedtext"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Werkteile, Sätze, Tempi"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Fassungen"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Quellen"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Aufführungen"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Link zum ABLO"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Verweis auf die Revisionsberichte"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Bibliographie"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Quellenbeschreibungen",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "table",
+				"content": [
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Titel"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Besetzung / Stimmen"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Kategorie"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Widmungstext"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Schreiber"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Schreibmedium"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Beschreibstoff"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Ort, Zeitraum"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Wasserzeichen"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Ergänzungen"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Signatur"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Provenienz"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Vorbesitzer"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Kopie (v.a. A-Wn Photogrammarchiv)"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Kategorie (Druck)"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Verlag (Druck)"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Platten-Nummer (Druck)"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Referenzquelle (Druck)"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Eine Besonderheit des Werkverzeichnisses ist dabei die enge Anbindung an das Anton Bruckner-Lexikon online, sodass im jeweiligen Werk eine Verknüpfung zum entsprechenden Lexikon-Artikel besteht. Diese Verknüpfung ermöglichte es auf die Dopplung einiger Angaben zu verzichten: so wurde die jeweilige Werkgenese nur stichpunktartig wiedergegeben und auf eine detaillierte Bibliographie bei einzelnen Datensätzen verzichtet. Ergänzt wurden Literaturangaben nur dann, wenn sie quellenspezifische Informationen enthalten, die für die Quellenbeschreibungen relevant sind, nicht aber zwingend für das gesamte Werk."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Aufführungsdaten wurden soweit wie möglich aus dem ABLO übernommen. Die dortigen Daten stützen sich weitestgehend auf Angaben aus der Bruckner Biographie von August Göllerich und Max Auer* sowie auf weitere Daten, die Franz Scheder zusammengetragen hat. Durch die Autoren und die ABLO-Redaktion wurden Ungenauigkeiten bereits recherchiert, sodass sich das Werkverzeichnis auf diese Angaben verlässt. Hinzugekommen sind recherchierbare Aufführungsdaten über die Volltextsuche des Zeitschriftenarchivs der ÖNB. Diese wurden von den Editoren des Werkverzeichnisses nach Möglichkeit mit der Datenbank des Anton Bruckner Instituts Linz (ABIL) abgeglichen. Eingeflossen sind dabei lediglich die Aufführungen, die bis zu Bruckners Todesjahr 1896 stattfanden. Eine Ausnahme bilden Uraufführungen, die posthum erfolgten und deshalb ebenfalls aufgenommen wurden."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Mit der Auflistung der Quellen geht eine ausführliche Quellenbeschreibung einher, diese wurden auf Basis der Vorarbeiten der Quellendatenbank auf bruckner-online.at übernommen, korrigiert, ergänzt, verbessert und vereinheitlicht."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "* Göllerich, August und Auer, Max: Anton Bruckner. Ein Lebens- und Schaffensbild. Von August Göllerich. (Ab Bd. 2: ) Nach dessen Tod ergänzt und hrsg. von Max Auer. 4 Bde. (= Deutsche Musikbücherei 36-39, Regensburg 1922-1937 ), 2. Auflage 1938; Reprint Regensburg 1974."
+					}
+				]
+			}
+		]
+	}
+}

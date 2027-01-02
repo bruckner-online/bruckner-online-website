@@ -1,0 +1,311 @@
+{
+	"title": "Kitzler-Studienbuch: Projekt",
+	"path": "forschung/kitzler-studienbuch-projektbeschreibung",
+	"image": "startseite-6-fe7cd6",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Digitale Musikanalyse mit den Techniken der ",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "Music Encoding Initiative",
+						"marks": [
+							{
+								"type": "bold"
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (MEI) am Beispiel der Kompositionsstudien Anton Bruckners",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Aufgabe dieses interdisziplinären Projekts war die Entwicklung einer automatisierten Analyse harmonischer Strukturen auf Grundlage von XML-codierter Musik am Beispiel des sogenannten "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler-Studienbuchs",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Anton Bruckners. Hier sollte zum ersten Mal die praktische Umsetzung getestet und die Grenzen des Machbaren erschlossen werden. Neben computerbasierten Methoden und Werkzeugen zur Harmonieanalyse wurden neuartige Visualisierungskonzepte entwickelt, die es erlauben, große Musikdatenbestände hinsichtlich harmonischer Strukturen und Varianten auf interaktive Weise zu durchsuchen, zu analysieren und die Ergebnisse am Computerbildschirm darzustellen."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Als Datengrundlage wurde das "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler-Studienbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in zeitgemäßer Weise digital erschlossen. Dazu wurden sämtliche Inhalte in das Codierungsformat der "
+					},
+					{
+						"type": "text",
+						"text": "Music Encoding Initiative",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (MEI) transkribiert und auf Taktebene mit den bereits vorhandenen Digitalisaten der Handschrift verknüpft. Die Analyse der Musik erfolgte nicht auf Grundlage von Audiodateien (digital konservierter Livemusik), sondern von in MEI codierter „verschriftlichter“ Musik (Musiknotation). Das "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler-Studienbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " eignet sich hierfür in besonderer Weise, da es zahlreiche harmonische Studien enthält, die weitgehend ohne größeren musikalischen Rahmen eine Vielzahl an harmonischen Entwicklungen abdecken und so eine beachtliche inhaltliche Bandbreite zur Verfügung stellen kann."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Möglichkeit der automatisierten Auswertung umfassender Musikkorpora kann zu einem Paradigmenwechsel innerhalb der Historischen Musikwissenschaft führen: Bisherige Methoden würden nicht überflüssig, könnten aber aufgrund des objektiv vorgegebenen Befundes – der als solcher kritisch zu überprüfen wäre – mit neuen Fragestellungen konfrontiert werden."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Das zweijährige Projekt, angesiedelt am Institut für kunst- und musikhistorische Forschungen, wurde aus Mitteln der Digital Humanities-Förderprogram GO!DIGITAL 2.0 der Österreichischen Akademie der Wissenschaften finanziert."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Projektleitung",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Doz. Dr. Robert Klugseder"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Mitarbeiterinnen und Mitarbeiter",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Paul Gulewycz, M.A."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Peter Provaznik"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Agnes Seipelt, M.A."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Scientific Advisory Board",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Dr. Johannes Kepper (Beethovens Werkstatt, ZEN|M|E|M )"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Dr. Laurent Pugin (RISM Schweiz)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Kooperationspartner",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "ZEN|M|E|M : Zentrum Musik – Edition – Medien Detmold/Paderborn",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenmem.de/confluence/"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "VEROVIO, RISM Schweiz",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.verovio.org/index.xhtml"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Österreichische Nationalbibliothek",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.onb.ac.at/bibliothek/sammlungen/musik"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Das Projekt auf GitHub",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "https://github.com/paavomare/Bruckner-Study-Book-Viewer",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://github.com/paavomare/Bruckner-Study-Book-Viewer"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

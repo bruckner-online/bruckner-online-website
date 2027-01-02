@@ -1,0 +1,934 @@
+{
+	"title": "Leben: St. Florian (1845 – 1855)",
+	"path": "leben/st-florian",
+	"image": "leben-st-florian-8eb0b5",
+	"stripedTables": false,
+	"vita": [
+		{
+			"period": "1845",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 25. September: Schulgehilfe in St. Florian während zehn Jahren bei 36 Gulden Jahreslohn; Bruckner wohnt wieder bei der Lehrerfamilie Bogner."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ erneut Orgelunterricht bei Kattinger (vermutlich bis Ende 1849)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ bis 1851 zahlreiche Gelegenheitskompositionen: weltliche und kirchliche Vokalmusik."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ "
+							},
+							{
+								"type": "text",
+								"text": "Tantum ergo",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 43, evtl. auch schon 1844)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Studium der Kompositionslehre von Heinrich Christoph Koch."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1846",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ Weiterbildung in den Fächern Physik und Latein."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Februar bis 9. Juni: "
+							},
+							{
+								"type": "text",
+								"text": "Tantum ergo",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 42, einige Aufführungen bis 1856)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ "
+							},
+							{
+								"type": "text",
+								"text": "Vier Tantum ergo",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 41, zahlreiche Teilaufführungen bis 1858)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ "
+							},
+							{
+								"type": "text",
+								"text": "Nachspiel",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " d-Moll (WAB 126, evtl. auch später)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1847",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 28. Januar: Tod der Patentante Rosalia."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 1. Bassist im Männerquartett."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ "
+							},
+							{
+								"type": "text",
+								"text": "Der Lehrerstand",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 77), Michael Bogner gewidmet."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ "
+							},
+							{
+								"type": "text",
+								"text": "Vorspiel und Fuge",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " c-Moll für Orgel (WAB 131); die Fuge ist auf 15. Januar datiert."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ zwei "
+							},
+							{
+								"type": "text",
+								"text": "Aequale",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " c-Moll für drei Posaunen (WAB 114 und 149)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1848",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ zwei Zeugnisse über die Befähigung als Organist von Kattinger und Joseph Pfeiffer; März: wahrscheinlich Ernennung zum provisorischen Stiftsorganisten (evtl. erst Februar 1850)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Orgel-Wettspiel in St. Florian."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ lehnt Klavierlehrerstelle am Gymnasium Kremsmünster ab."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 13. September: Tod des Stiftsschreibers Franz Sailer; Bruckner erbt dessen Bösendorfer-Flügel."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Teilnahme an der Nationalgarde."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Männerquartett "
+							},
+							{
+								"type": "text",
+								"text": "Sternschnuppen",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 85)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ "
+							},
+							{
+								"type": "text",
+								"text": "In jener letzten der Nächte",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 17); Erstaufführung vermutlich am Gründonnerstag oder Karfreitag."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 1. November: kontrapunktische Studien zu Mendelssohns "
+							},
+							{
+								"type": "text",
+								"text": "Paulus",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": "; eine der Skizzen später in der "
+							},
+							{
+								"type": "text",
+								"text": "Missa solemnis",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 29) wiederverwendet."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1849",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 12. Oktober: Ernennung zum Privatlehrer der Sängerknaben."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 14. März: "
+							},
+							{
+								"type": "text",
+								"text": "Requiem",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " d-Moll (WAB 39) auf den Tod Franz Sailers; Erstaufführung zum 1. Todestag; drei weitere Aufführungen bis 1854; Überarbeitung 1892."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1850",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ Weiterbildung an der Unterrealschule bis Oktober 1851."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 28. Februar: provisorischer Stiftsorganist (evtl. schon März 1848)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 10. Juli: Selbstmord des Firmpaten Johann Baptist Weiß wegen ungerechtfertigter Vorwürfe der Veruntreuung von Vereinsgeldern."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Klavierstücke "
+							},
+							{
+								"type": "text",
+								"text": "Lancier-Quadrille",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 120) und "
+							},
+							{
+								"type": "text",
+								"text": "Steiermärker",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 122) für Aloisia Bogner."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1851",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ Aushilfsarbeit in der Bezirksgerichtskanzlei."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ definitive Anstellung als erster Stiftsorganist, Jahresgehalt: 80 Gulden (zuzüglich 36 Gulden als Lehrer sowie 36 Gulden für den Privatunterricht der Sängerknaben)."
+							}
+						]
+					},
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "Werke:"
+							}
+						]
+					},
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ mehrere Kantaten und Lieder zu Namensfesten."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ zwei Sängersprüche für die Liedertafel Eferding (WAB 83)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1852",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ Jahresanfang: Besuch bei lgnaz Aßmayr in Wien, um ihm die Partitur des "
+							},
+							{
+								"type": "text",
+								"text": "Requiem",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 39) vorzulegen; später Widmung des "
+							},
+							{
+								"type": "text",
+								"text": "114",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": ". "
+							},
+							{
+								"type": "text",
+								"text": "Psalms",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": "."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 6. Juni: Sängerfahrt der Linzer Liedertafel "
+							},
+							{
+								"type": "text",
+								"text": "Frohsinn",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " nach St. Florian."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 19. Dezember: Franz Joseph Rudigier (1811-1884) wird Bischof von Linz."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Juli: "
+							},
+							{
+								"type": "text",
+								"text": "114",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": ". "
+							},
+							{
+								"type": "text",
+								"text": "Psalm",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 36)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 15. August: "
+							},
+							{
+								"type": "text",
+								"text": "Magnificat",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 24)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 28. oder 29. September: Erstaufführung der Kantate "
+							},
+							{
+								"type": "text",
+								"text": "Heil, Vater, Dir zum hohen Feste",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 61b) in Linz; Bruckners Orgelspiel wird in der "
+							},
+							{
+								"type": "text",
+								"text": "Linzer Zeitung",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " – ohne Namensnennung – erwähnt."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1853",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 25. Juli: (erfolglose) Bewerbung um eine Kanzleistelle."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ drei Aufführungen des "
+							},
+							{
+								"type": "text",
+								"text": "Tantum ergo",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 42)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1854",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 24. März: Tod des Stiftsabtes Michael Arneth; Bruckner schreibt zum Begräbnis drei Werke."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 9. Oktober: Orgelprüfung vor Ignaz Aßmayr, Simon Sechter und Gottfried Preyer in der Wiener Piaristenkirche."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ April oder Mai bis 8. August: "
+							},
+							{
+								"type": "text",
+								"text": "Missa solemnis",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " b-Moll (WAB 29); 14. September: Erstaufführung in St. Florian zur Amtseinsetzung des neuen Abtes Friedrich Mayr."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 1. August: Erstaufführung des "
+							},
+							{
+								"type": "text",
+								"text": "Magnificat",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " (WAB 24) in St. Florian; zwei weitere Aufführungen bis 1855."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1855",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 25./26. Januar: Hauptschullehrerprüfung in Linz."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ ab Juli: Musiktheorie-Unterricht bei Simon Sechter (1788-1867) in Wien."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ im Sommer Bewerbung um die Domorganistenstelle in Olmütz."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 13. November: erfolgreiches Probespiel für die Organistenstelle an der Stadtpfarrkirche Linz, danach provisorischer Dom- und Stadtpfarrorganist."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 22. Dezember: Ende der Tätigkeit als Schullehrer."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 24. Dezember: Einzug in die Dienstwohnung im "
+							},
+							{
+								"type": "text",
+								"text": "Mesnerhäusl",
+								"marks": [
+									{
+										"type": "italic"
+									}
+								]
+							},
+							{
+								"type": "text",
+								"text": " am Pfarrplatz in Linz."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ bis 1861 zahlreiche Gelegenheitswerke: Festgesänge für Männerchor und Soli zu Festen und Begräbnissen; Kantaten und Lieder zu Namensfesten; kleine Klavierstücke u. a. zu Unterrichtszwecken."
+							}
+						]
+					}
+				]
+			}
+		}
+	],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "zusammengestellt von Alexandra Jud und Damaris Leimgruber (aus: Hans-Joachim Hinrichsen (Hg.): "
+					},
+					{
+						"type": "text",
+						"text": "Bruckner-Handbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", Stuttgart 2010, S. XIII-XXIII)."
+					}
+				]
+			}
+		]
+	}
+}

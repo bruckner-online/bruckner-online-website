@@ -1,15 +1,16 @@
 ---
 import Embed from "@/components/content/embed.astro";
+import RichContent from "@/components/content/rich-content.astro";
 import { defaultLocale, type Locale } from "@/config/i18n.config";
 import ChronikLayout from "@/layouts/chronik-layout.astro";
 import PageLayout from "@/layouts/page-layout.astro";
-import { readPage } from "@/lib/content/page";
+import { getPage } from "@/lib/content/get-page";
 
 export const prerender = false;
 
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
 
-const { page, Content } = await readPage("forschung/chronologie-datenbank", locale);
+const page = await getPage(Astro.locals.content, "forschung-chronologie-datenbank");
 
 const documentTitle = page.title;
 const { title, image } = page;
@@ -25,7 +26,7 @@ const abcdEndpoint = entryId
 <PageLayout locale={locale} title={documentTitle}>
 	<ChronikLayout image={image} title={title}>
 		<div class="prose">
-			<Content />
+			<RichContent value={page.content} />
 		</div>
 		<Embed caption="Anton Bruckner Chronologie Datenbank" href={abcdEndpoint} />
 	</ChronikLayout>

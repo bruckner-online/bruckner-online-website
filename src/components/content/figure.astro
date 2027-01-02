@@ -1,19 +1,24 @@
 ---
-import { Image } from "astro:assets";
+import type { RichTextDocument } from "@acdh-oeaw/cms/schema";
 
-import { getImageImport } from "@/lib/get-image-import";
+import RichNodes from "@/components/content/rich-nodes.astro";
+import MediaImage from "@/components/media-image.astro";
 
 interface Props {
-	alt?: string;
-	href: string;
+	alt?: string | null;
+	caption?: RichTextDocument | null;
+	/** Id of the image in the media library. */
+	image: string;
 }
 
-const { alt = "", href } = Astro.props;
+const { alt, caption, image } = Astro.props;
 ---
 
 <figure>
-	<Image alt={alt} src={getImageImport(href)} />
-	<figcaption>
-		<slot />
-	</figcaption>
+	<MediaImage alt={alt ?? undefined} id={image} />
+	{caption != null ? (
+		<figcaption>
+			<RichNodes value={caption} />
+		</figcaption>
+	) : null}
 </figure>

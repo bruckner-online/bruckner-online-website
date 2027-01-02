@@ -1,0 +1,44 @@
+---
+/**
+ * Public pages are prerendered, and cannot show drafts. The admin ui links to these instead, see `previewPath` in
+ * `@/cms/config`. The middleware of the cms only lets in signed-in users, and provides the drafts.
+ */
+
+import { hasRoute } from "@/lib/content/has-route";
+import BibliographyView from "@/views/bibliography-view.astro";
+import IndexView from "@/views/index-view.astro";
+import LexiconAbbreviationsView from "@/views/lexicon-abbreviations-view.astro";
+import LexiconProjectView from "@/views/lexicon-project-view.astro";
+import LexiconView from "@/views/lexicon-view.astro";
+import PageView from "@/views/page-view.astro";
+
+export const prerender = false;
+
+const path = Astro.params.path ?? "";
+
+const pages = path !== "" ? await Astro.locals.content.list("pages") : [];
+const page = pages.find((page) => {
+	return page.data.path === path;
+})?.data;
+
+if (path !== "" && page == null) {
+	return new Response(null, { status: 404 });
+}
+
+/** Views of prerendered pages which have a route of their own. */
+const views = {
+	"leben/bibliographie": BibliographyView,
+	lexikon: LexiconView,
+	"lexikon/abkuerzungen": LexiconAbbreviationsView,
+	"lexikon/projekt": LexiconProjectView,
+};
+
+const View = Object.hasOwn(views, path) ? views[path as keyof typeof views] : PageView;
+
+/** Other pages with a route of their own are rendered on request, and can show drafts themselves. */
+if (View === PageView && hasRoute(path)) {
+	return Astro.redirect(`/${path}?preview`);
+}
+---
+
+{page != null ? <View page={page} /> : <IndexView />}

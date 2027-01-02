@@ -9,7 +9,7 @@ import { getImageUrl } from "@/features/lexicon/images";
 import LexiconLayout from "@/features/lexicon/layouts/lexicon-layout.astro";
 import { rewriteLegacyLinks } from "@/features/lexicon/legacy-links";
 import PageLayout from "@/layouts/page-layout.astro";
-import { reader } from "@/lib/content/reader";
+import { getPage } from "@/lib/content/get-page";
 import { createI18n } from "@/lib/i18n";
 
 export const prerender = false;
@@ -20,7 +20,7 @@ assert(id, "Missing id.");
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
 const { t } = await createI18n(locale);
 
-const page = await reader().collections.pages.readOrThrow("lexikon/artikel");
+const page = await getPage(Astro.locals.content, "lexikon-artikel");
 
 const documentTitle = page.title;
 const { title } = page;

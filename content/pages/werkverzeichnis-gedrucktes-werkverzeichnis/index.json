@@ -1,0 +1,328 @@
+{
+	"title": "Gedrucktes Werkverzeichnis Anton Bruckner",
+	"path": "werkverzeichnis/gedrucktes-werkverzeichnis",
+	"image": "werkverzeichnis-gedrucktes-werkverzeichnis-d70308",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "hrsg. von Robert Klugseder, unter inhaltlicher Mitarbeit von Clemens Gubsch und Desiree Mayer"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Hollitzer Wissenschaftsverlag Wien",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.hollitzer.at/buch/werkverzeichnis-anton-bruckner"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". "
+					},
+					{
+						"type": "text",
+						"text": "Gefördert durch den FWF. Der Wissenschaftsfond",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.fwf.ac.at/forschungsradar/10.55776/PUB1049"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Rechtzeitig zum Anton Bruckner-Jubiläumsjahr 2024 (200. Geburtstag) erscheint das neue "
+					},
+					{
+						"type": "text",
+						"text": "Werkverzeichnis Anton Bruckner (WAB)",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " als zweibändiger Druck. Das Verzeichnis basiert auf den Ergebnissen des 2019 im Wesentlichen abgeschlossenenen Projekts „Digitales Werkverzeichnis Anton Bruckner“."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die von Renate Grasberger in der ersten Version der Werkübersicht (1974) eingeführten und bewährten Werknummern wurden überwiegend beibehalten. Auf dieser Grundlage erarbeitete man eine neue Werksystematik, die eine Erweiterung um die Kategorien "
+					},
+					{
+						"type": "text",
+						"text": "Studien",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "Bearbeitungen",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "Abschriften von Werken anderer Komponisten",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und "
+					},
+					{
+						"type": "text",
+						"text": "Falsa",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " darstellt."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Kategorien "
+					},
+					{
+						"type": "text",
+						"text": "Geistliche Vokalmusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und "
+					},
+					{
+						"type": "text",
+						"text": "Weltliche Vokalmusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " bleiben bestehen, wohingegen die Kategorien "
+					},
+					{
+						"type": "text",
+						"text": "Orchesterwerke",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " – aufgespalten in "
+					},
+					{
+						"type": "text",
+						"text": "Symphonien",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und "
+					},
+					{
+						"type": "text",
+						"text": "Andere Orchesterwerke",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " – "
+					},
+					{
+						"type": "text",
+						"text": "Kammermusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "Bläsermusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "Klavierstücke",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und "
+					},
+					{
+						"type": "text",
+						"text": "Orgelwerke",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in der übergeordneten Gruppe "
+					},
+					{
+						"type": "text",
+						"text": "Instrumentalmusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " zusammengefasst wurden."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Ausgehend von den 149 Werken, die im älteren Werkverzeichnis gelistet sind, wurde das neue Verzeichnis auf über 300 Werke erweitert, wobei auch autographe Skizzen, Studienmaterialien, Abschriften und Bearbeitungen einbezogen wurden. Ein Novum des neuen Werkverzeichnisses ist auch die Berücksichtigung von mehrstimmigen Notenincipits, bei mehrteiligen Werken auch für den Beginn jedes Abschnittes."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Band 1: WAB 1 bis WAB 95, ca. 700 S., 18,5 x 25,5 cm, Deutsch, Hardcover. ISBN 978-3-99094-171-3 (hbk) € 95,00. ISBN 978-3-99094-172-0 Open Access"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Band 2: WAB 96 bis WAB add 334, ca. 780 S., 18,5 x 25,5 cm, Deutsch, Hardcover. ISBN 978-3-99094-173-7 (hbk) € 95,00. ISBN 978-3-99094-174-4 Open Access"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Das gedruckte Werkverzeichnis wird anlässlich Bruckners Geburtstag bei einem "
+					},
+					{
+						"type": "text",
+						"text": "Festgottesdienst in der Jesuitenkirche Wien am Samstag 7. September",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/anton-bruckner-2024"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " präsentiert."
+					}
+				]
+			}
+		]
+	}
+}

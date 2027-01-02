@@ -1,0 +1,327 @@
+{
+	"title": "Kitzler-Studienbuch: Imageviewer",
+	"path": "forschung/kitzler-studienbuch-imageviewer",
+	"image": "startseite-6-fe7cd6",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Darstellung der "
+					},
+					{
+						"type": "text",
+						"text": "digitalen Edition",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " erfolgt durch die Editions- und die Analyseansicht. Die beiden Modi unterscheiden sich vor allem durch ihre verschiedenen Funktionen. In der "
+					},
+					{
+						"type": "text",
+						"text": "Editionsansicht",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " werden hochauflösende Digitalisate des Originalmanuskripts mit der Edition synoptisch gegenübergestellt. Beide Fenster können in den Vollbildmodus wechseln und mit stufenlosem Zoom genauer betrachtet werden. In der Notenedition werden neben der herkömmlichen schwarzen Farbwahl bestimmte Teile des Notentexts "
+					},
+					{
+						"type": "text",
+						"text": "farbig hervorgehoben",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ": gelöschtes Material ist grau, ersetztes Material rot und ergänztes Material blau markiert. Zwischen Bruckners "
+					},
+					{
+						"type": "text",
+						"text": "Korrekturmethoden",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " kann entweder global über den Add/Del-Button oder einzeln per Klick auf eine entsprechend hervorgehobene Stelle gewechselt werden. Ein "
+					},
+					{
+						"type": "text",
+						"text": "MIDI-Player",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " mit Temporegler ermöglicht eine vereinfachte, jedoch sofort verfügbare Audiointerpretation des vorliegenden Notenmaterials."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Zusätzlich zur Notation befinden sich im "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler-Studienbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " zahlreiche "
+					},
+					{
+						"type": "text",
+						"text": "Textanmerkungen",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " zu den Übungen und Bruckners kompositorischen Entscheidungen. Die teilweise schwer zu entziffernde Kurrentschrift ist ihm selbst zuzuordnen, wobei er bei den von ihm notierten Fragen die Antworten seines Lehrers fast immer selbst hinzufügte. Um festzulegen, wie die Darstellung dieser handschriftlichen Kommentare, die meist am Seitenrand oder zwischen den Notenzeilen geschrieben wurden, im Imageviewer umzusetzen ist, wurden sie in zwei Kategorien eingeteilt: Kurze Informationen, die das Notenbild in einen Kontext bringen, wie zum Beispiel Hinweise zu Schlussbildungen und Tonarten, werden in der digitalen Edition angezeigt. Längere Anmerkungen, Beschreibungen oder Fragen sind jedoch zu umfangreich, sodass sie das Notenbild überfrachten und unübersichtlicher machen würden. Deshalb können die Transkriptionen dieser Annotationen im Faksimilefenster hinzugeschaltet und per Klick auf den jeweiligen Kommentar angezeigt werden. Zur Verbesserung der Lesbarkeit besteht zudem die Möglichkeit, "
+					},
+					{
+						"type": "text",
+						"text": "abgekürzte Wörter aufzulösen",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", in dem der Mauscursor über ein entsprechendes Wort platziert wird. In der Faksimileansicht kann das "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler-Studienbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Seite für Seite durchgeblättert werden, wobei die Seiten mit der ausgewählten Option des synchronisierten Weiterblätterns im Faksimile- und Editionsfenster gleichzeitig wechseln."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Das Manuskript ist auch in einzelne betitelte Abschnitte, die sich an der inhaltlichen Strukturierung von Paul Hawkshaw und Erich Wolfgang Partsch* orientieren, eingeteilt. Diese Abschnitte können in einer Vorschlagsliste aufgerufen werden. Dadurch lassen sich gezielt bestimmte Übungen, Skizzen, Entwürfe und Werke auswählen."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Aus der Editionsansicht kann über eine Schaltfläche in die "
+					},
+					{
+						"type": "text",
+						"text": "Analyseansicht",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " gewechselt werden. Dieser Modus konzentriert sich auf den "
+					},
+					{
+						"type": "text",
+						"text": "letztgültigen Bearbeitungszustand",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " der Kompositionen, die mithilfe der automatischen Harmonieanalyse untersucht werden können. Um ein möglichst konsistentes Notenbild zu generieren, fallen sämtliche Textvarianten ebenso weg wie Faulenzer-Zeichen und vide-Vermerke zu einzelnen Takten oder größeren Abschnitten."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "* Das “Kitzler-Studienbuch”: Anton Bruckners Studien in Harmonie- und Instrumentationslehre bei Otto Kitzler (1861-63) (= Sämtliche Werke: kritische Gesamtausgabe XXV), Wien 2014, XVIII-XXIII."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Navigation"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Kitzler-Studienbuch: Digitale Edition und Musikanalyse",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Projektbeschreibung",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-projektbeschreibung"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Musikanalyse",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-musikanalyse"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Beschreibung der Codierung",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-codierung"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Imageviewer",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://bruckner-studienbuch.acdh-dev.oeaw.ac.at/"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,46 @@
+{
+	"title": "Bruckner Forschung international",
+	"path": "forschung/international",
+	"image": "forschung-international-39fc2f",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "An dieser Stelle besteht für Bruckner-Forscher*innen die Möglichkeit, laufende Projekte bzw. Forschungsvorhaben oder Publikationen vorzustellen. Bitte senden Sie uns Ihre Informationen über das "
+					},
+					{
+						"type": "text",
+						"text": "Kontaktformular",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/kontakt"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " dieser Website zu."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Aktuell keine Einträge."
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,15 +1,16 @@
 ---
 import slugify from "@sindresorhus/slugify";
-// import { Image } from "astro:assets";
-// import { getImageImport } from "@/lib/get-image-import";
+
+import MediaImage from "@/components/media-image.astro";
 
 interface Props {
 	name: string;
-	address?: string;
-	email?: string;
-	website?: string;
-	phone?: string;
-	logo?: string;
+	address?: string | null;
+	email?: string | null;
+	website?: string | null;
+	phone?: string | null;
+	/** Id of the image in the media library. */
+	logo?: string | null;
 }
 
 const { address, email, logo, name, phone, website } = Astro.props;
@@ -20,15 +21,12 @@ const id = slugify(name);
 <div class="grid gap-x-8 border-b py-6 sm:grid-cols-[160px_1fr]">
 	<div class="not-prose my-2">
 		{logo ? (
-			/** These images are tiny already, we shouldn't need to optimise anything. */
 			website ? (
 				<a aria-labelledby={id} class="grid w-full object-contain" href={website}>
-					{/* <Image alt="" src={getImageImport(logo)} /> */}
-					<img alt="" src={logo} />
+					<MediaImage alt="" id={logo} />
 				</a>
 			) : (
-				// <Image alt="" class="object-contain w-full" src={getImageImport(logo)} />
-				<img alt="" class="w-full object-contain" src={logo} />
+				<MediaImage alt="" class="w-full object-contain" id={logo} />
 			)
 		) : null}
 	</div>

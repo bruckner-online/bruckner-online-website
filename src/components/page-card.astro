@@ -1,9 +1,8 @@
 ---
-import { Image } from "astro:assets";
-
-import { getImageImport } from "@/lib/get-image-import";
+import MediaImage from "@/components/media-image.astro";
 
 interface Props {
+	/** Id of the image in the media library. */
 	image?: string | null;
 }
 
@@ -12,12 +11,12 @@ const { image } = Astro.props;
 
 <div class="prose my-2 bg-white shadow-lg shadow-neutral-500">
 	{image != null ? (
-		<Image
+		<MediaImage
 			alt=""
 			class="h-auto w-full px-4 pt-8"
 			fetchpriority="high"
 			loading="eager"
-			src={getImageImport(image)}
+			id={image}
 		/>
 	) : null}
 	<div class="grid gap-y-4 px-8 pb-12 pt-6 text-neutral-500">

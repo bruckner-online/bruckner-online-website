@@ -1,0 +1,438 @@
+{
+	"title": "Leben: Kindheit und Jugend (1824-1845)",
+	"path": "leben/kindheit-und-jugend",
+	"image": "leben-kindheit-und-jugend-90dec4",
+	"stripedTables": false,
+	"vita": [
+		{
+			"period": "1824 – 1832",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 4. September: (Joseph) Anton Bruckner wird in Ansfelden, Oberösterreich, als das erste von elf Kindern geboren (von denen fünf überleben). Eltern: Anton Bruckner (1791-1837), Schullehrer und Kirchenmusiker; Theresia Helm (1801-1860)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Schulbesuch in den ersten Jahren in Ansfelden; Klavier-und Orgelunterricht beim Vater."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1833",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 1. Juni: Firmung im Alten Dom in Linz (Firmpate: Johann Baptist Weiß)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 28. Juli: Geburt des Bruders Ignaz (1833-1913)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1834",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ als Zehnjähriger erste Orgeldienste im Gottesdienst."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1835",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ Bruckner zieht nach Hörsching in den Haushalt seines Cousins und Firmpaten Johann Baptist Weiß und erhält bei diesem Unterricht in Orgelspiel und Generalbass (bis 1837)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ in Hörsching erste Kompositionen, u. a. Pange lingua (WAB 31)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1836",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ Herbst: Erkrankung des Vaters; Rückkehr Bruckners ins elterliche Haus nach Ansfelden."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1837",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 7. Juni: Tod des Vaters."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Ende Juli: Bruckner wird Sängerknabe im Augustiner-Chorherrenstift St. Florian; Orgelunterricht u. a. bei Anton Kattinger (bis 1840)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Wohnen und Unterricht beim Schulleiter Michael Bogner."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1839",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 24. April: Bruckner schließt die Volksschule als Primus ab."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Kontakt mit Karl Seiberl (1830-1918), der als Sängerknabe ebenfalls bei der Familie Bogner lebt und der Bruckner lebenslang freundschaftlich verbunden bleibt."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1840",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 15. Oktober: Beginn der zehnmonatigen Ausbildung zum Schulgehilfen an der Präparandie der k.k. Normalhauptschule in Linz; Unterricht in Harmonie-und Generalbasslehre, Choralgesang und Orgelspiel bei Johann August Dürrnberger."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Besuch der von Karl Zappe, Konzertmeister am Linzer Theater, veranstalteten Konzerte (u. a. Ouvertüren von Carl Maria von Weber, Beethovens Vierte Sinfonie, 2. Oktober: Beethovens Fidelio)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Abschrift von Michael Haydns Deutscher Messe Hier liegt vor Deiner Majestät für einen Schulkollegen."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1841",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 3. Oktober: Dienstantritt als Schulgehilfe in Windhaag bei Freistadt; das jährliche Gehalt beträgt 12 Gulden."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Studium von J.S. Bachs Kunst der Fuge, von Präludien und Fugen J.G. Albrechtsbergers, von F.W. Marpurgs Handbuch beim Generalbass und der Komposition und von D.G. Türks Generalbasslehre ."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1842",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 16. Juni: Bruckners Leistung wird bei einer Inspektion positiv beurteilt."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Windhaager Messe in C-Dur (WAB 25), Anna Maria Jobst gewidmet."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1843",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 19. Januar: Dienstende in Windhaag; 23. Januar: Anstellungsdekret als Schulgehilfe in Kronstorf bei Steyr; Bruckner wohnt bei der Lehrerfamilie Lehofer."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Unterricht bei Leopold von Zenetti in Enns: dreimal wöchentlich bis 1845, in gelockerter Form bis 1855."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Gründung eines Männerquartetts in Kronstorf."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ zwischen 1843 und 1845: Komposition der Zwei Asperges (WAB 3, signiert Anton Bruckner m.p.ria./ Comp.)."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ bis 1845 entstehen etliche kirchenmusikalische Chöre und weltliche Vokalwerke."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1844",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Messe für den Gründonnerstag (WAB 9); 4. April: mutmaßlicher Termin der Erstaufführung."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ Tantum ergo (WAB 43, evtl. auch erst 1845)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"period": "1845",
+			"description": {
+				"type": "doc",
+				"content": [
+					{
+						"type": "paragraph",
+						"content": [
+							{
+								"type": "text",
+								"text": "■ 27./28. Mai: Lehrerprüfung beim bischöflichen Konsistorium in Linz."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 24. Juni: Zeugnis über die am 29. Mai abgelegte Prüfung in den musikalischen Fächern."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 19. August: Präparandie-Zeugnis: kann als Lehrer in Vorschlag gebracht werden."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ 23. September: Dienstende in Kronstorf."
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "Werke:"
+							},
+							{
+								"type": "hardBreak"
+							},
+							{
+								"type": "text",
+								"text": "■ März: Requiem für Männerchor und Orgel (WAB 133, verschollen); Erstaufführung in Kirchberg; weitere Aufführungen am 11. März 1852 und 4. April 1854."
+							}
+						]
+					}
+				]
+			}
+		}
+	],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "zusammengestellt von Alexandra Jud und Damaris Leimgruber (aus: Hans-Joachim Hinrichsen (Hg.): "
+					},
+					{
+						"type": "text",
+						"text": "Bruckner-Handbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", Stuttgart 2010, S. XIII-XXIII)."
+					}
+				]
+			}
+		]
+	}
+}

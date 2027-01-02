@@ -1,67 +1,23 @@
 ---
-import MainContent from "@/components/main-content.astro";
-import PageCard from "@/components/page-card.astro";
-import PageSection from "@/components/page-section.astro";
-import PageTitle from "@/components/page-title.astro";
-import { defaultLocale, type Locale } from "@/config/i18n.config";
-import PageLayout from "@/layouts/page-layout.astro";
-import { processMdx } from "@/lib/content/mdx";
-import { reader } from "@/lib/content/reader";
+import { cms } from "@/cms/server";
+import { getPage } from "@/lib/content/get-page";
+import { hasRoute } from "@/lib/content/has-route";
+import PageView from "@/views/page-view.astro";
 
 export async function getStaticPaths() {
-	const _pages = await reader().collections.pages.all();
+	const pages = await cms.createReader().list("pages");
 
-	const pages = _pages.filter((page) => {
-		return (
-			!page.slug.startsWith("lexikon/") &&
-			!page.slug.startsWith("forschung/kopisten/") &&
-			page.slug !== "werkverzeichnis/wab" &&
-			page.slug !== "forschung/chronologie-datenbank" &&
-			page.slug !== "kontakt"
-		);
-	});
-
-	return pages.flatMap((page) => {
-		return { params: { id: page.slug }, props: { page: page.entry } };
-	});
+	return pages
+		.filter((page) => {
+			return !hasRoute(page.data.path);
+		})
+		.map((page) => {
+			return { params: { id: page.data.path }, props: { pageId: page.id } };
+		});
 }
 
-const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
-
-const { page } = Astro.props;
-const { id } = Astro.params;
-
-const documentTitle = page.title;
-const { title, image, vita } = page;
-const tablesStriped = page["tables-striped"];
-
-const { default: Content } = await processMdx(await page.content(), locale);
+/** Not passed as prop, because the development server would show the previous content after it was changed. */
+const page = await getPage(Astro.locals.content, Astro.props.pageId);
 ---
 
-<PageLayout locale={locale} title={documentTitle}>
-	<MainContent>
-		<PageSection variant="full-height">
-			<PageCard image={image}>
-				<PageTitle>{title}</PageTitle>
-				<div class:list={["leading-7", { "tables-striped": tablesStriped }]} data-slug={id}>
-					<Content />
-					{vita.map(async (vitaEntry, idx) => {
-						const { period, description } = vitaEntry;
-						const { default: Description } = await processMdx(await description, locale);
-						return (
-							<>
-								<div class="flex flex-col md:flex-row">
-									<div class="w-44">{period}</div>
-									<div class="flex-1">
-										<Description />
-									</div>
-								</div>
-								{idx < vita.length - 1 && <hr class="mb-3 mt-2 border" />}
-							</>
-						);
-					})}
-				</div>
-			</PageCard>
-		</PageSection>
-	</MainContent>
-</PageLayout>
+<PageView page={page} />

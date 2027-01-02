@@ -1,0 +1,55 @@
+---
+/**
+ * An image in the media library.
+ *
+ * `<CmsImage>` links to the `/media` route of the cms, which resizes images on request. Most pages are prerendered, and
+ * should not depend on that, so images which were available in the build are optimised by astro. Only images which were
+ * uploaded since then, e.g. in previews, are left to the cms.
+ */
+
+import CmsImage from "@acdh-oeaw/cms/astro/components/cms-image.astro";
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+
+interface Props {
+	/** Defaults to the alternative text in the media library. */
+	alt?: string;
+	class?: string;
+	fetchpriority?: "high";
+	id: string;
+	loading?: "eager" | "lazy";
+	sizes?: string;
+	widths?: Array<number>;
+}
+
+const { alt, class: className, fetchpriority, id, loading, sizes, widths } = Astro.props;
+
+const images = import.meta.glob<{ default: ImageMetadata }>(
+	"/content/media/*/*.{avif,gif,jpg,png,svg,webp}",
+);
+
+const entry = await Astro.locals.content.entry("media", id);
+const image = entry != null ? images[`/${entry.data.key}`] : undefined;
+---
+
+{entry == null ? null : image != null ? (
+	<Image
+		alt={alt ?? entry.data.alt}
+		class={className}
+		fetchpriority={fetchpriority}
+		loading={loading}
+		sizes={sizes}
+		src={image()}
+		widths={widths}
+	/>
+) : (
+	<CmsImage
+		alt={alt}
+		class={className}
+		fetchpriority={fetchpriority}
+		id={id}
+		loading={loading}
+		sizes={sizes}
+		widths={widths}
+	/>
+)}

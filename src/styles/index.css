@@ -2,10 +2,9 @@
 
 @plugin "@tailwindcss/typography";
 
-/* Include CMS content and generated edition HTML even though the latter is gitignored. */
+/* Include generated edition HTML even though it is gitignored. */
 @source "../";
 @source "../edition";
-@source "../../content";
 @source inline("gap-4 max-w-full mb-0 md:grid-cols-[1.5fr_3fr] mt-0 my-0 overflow-x-scroll w-[100px] h-[100px] h-fit md:w-32 bg-neutral-100 px-2");
 
 @custom-variant dark (&:where([data-ui-color-scheme="dark"], [data-ui-color-scheme="dark"] *));

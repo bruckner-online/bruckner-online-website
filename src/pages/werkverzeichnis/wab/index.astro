@@ -1,18 +1,19 @@
 ---
 import Embed from "@/components/content/embed.astro";
+import RichContent from "@/components/content/rich-content.astro";
 import MainContent from "@/components/main-content.astro";
 import PageCard from "@/components/page-card.astro";
 import PageSection from "@/components/page-section.astro";
 import PageTitle from "@/components/page-title.astro";
 import { defaultLocale, type Locale } from "@/config/i18n.config";
 import PageLayout from "@/layouts/page-layout.astro";
-import { readPage } from "@/lib/content/page";
+import { getPage } from "@/lib/content/get-page";
 
 export const prerender = false;
 
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
 
-const { page, Content } = await readPage("werkverzeichnis/wab", locale);
+const page = await getPage(Astro.locals.content, "werkverzeichnis-wab");
 
 const documentTitle = page.title;
 const { title, image } = page;
@@ -30,7 +31,7 @@ const wabEndpoint = wabId
 			<PageCard image={image}>
 				<PageTitle>{title}</PageTitle>
 				<div>
-					<Content />
+					<RichContent value={page.content} />
 					<p>
 						Falls der eingebettete Katalog nicht verfügbar ist:{" "}
 						<a class="underline" href={wabEndpoint}>

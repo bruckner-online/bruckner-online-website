@@ -1,0 +1,883 @@
+{
+	"title": "Werksystematik",
+	"path": "werkverzeichnis/werksystematik",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Werksystematik des neuen Bruckner-Werkverzeichnisses bildet in den Kategorien A–K den bisherigen Quellenbestand aller bekannten Bruckner-Quellen ab (siehe Quellenlage). Die Diversität des vorhandenen Quellenmaterials erforderte es, den bereits im Grasberger-Verzeichnis vorhandenen Kategorien A–D, die Kategorien E–K zur Seite zu stellen, um nicht einen großen Anteil Brucknerscher Handschriften aus dem Verzeichnis auszuklammern. Gleichzeitig ist dem Werkverzeichnis somit ein Quellenkorpus eingegliedert, deren musikalischer Inhalt nicht dem typischen Anspruch an ein vollwertiges Werk entspricht und im Falle von Abschriften von Werken anderer Komponisten oder Kompositionsstudien sicher auch von Bruckner nicht als solche verstanden wurden. Nichtsdestotrotz haben sich die Editoren dafür entschieden, diese Quellen mit aufzunehmen, da mit dem Werkverzeichnis so einerseits die Perspektive um bisher weniger erforschte Bereiche in Bruckners Schaffen – wie der musikalischen Praxis in St. Florian oder der musikalischen Ausbildung in Linz und Wien – erweitert und andererseits die Gesamtheit des kompositorischen Wirkens und dessen Herausbildung durch das Studium anderer Komponisten abgebildet werden kann. Sämtliche vorliegenden Werke wurden gemäß ihrer gattungs- und besetzungsspezifischen Eigenheiten in die Kategorien eingeordnet und innerhalb der jeweiligen Kategorie (soweit möglich) alphabetisch sortiert. Anschließend wurden für diejenigen Werke, die keine Werknummer oder eine „WAB deest“-Nummer aufwiesen, neue Nummern ausgehend von der Ordnungszahl 200 vergeben."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Grundsätzlich sind die Werkeinträge der Datenbank (und auch des neuen, gedruckten Verzeichnisses) weiterhin in der Reihenfolge der WAB-Nummern geordnet. Die digitale Datenhaltung erlaubt jedoch auch eine Visualisierung anhand der Kategorien."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A. Geistliche Vokalmusik",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "1. Messen"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2. andere Vokalwerke"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2a. mit Instrumentalbegleitung"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2b. ohne Instrumentalbegleitung"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "B. Weltliche Vokalmusik",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "1. Kantaten"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2a. Chöre für gemischte Stimmen"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2b. Chöre für Männerstimmen"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "3. Solistisch besetzte Vokalmusik"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "C. Instrumentalmusik",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "1. Orchesterwerke ohne Symphonien"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2. Symphonien"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "3. Kammermusik"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "4. Bläsermusik"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "5. Klavierstücke"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "6. Orgelwerke"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "D. Verschollene Werke",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "E. Skizzen, Fragmente und Entwürfe",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "1. Geistliche Vokalmusik"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2. Weltliche Vokalmusik"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "3. Instrumentalmusik"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "F. Studien und analytische Arbeiten",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "1. Dokumente aus Bruckners Lehrjahren"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2. Dokumente von Bruckners Lehrtätigkeit"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "G. Bearbeitungen",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "H. Abschriften von Werken anderer Komponisten",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "I. Incerta",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "K. Falsa",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Werke der Kategorien A–D"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die in den Kategorien A–D eingeordneten Werken können als vollständige Werke bezeichnet werden. Die Kategorien "
+					},
+					{
+						"type": "text",
+						"text": "Geistliche Vokalmusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (A) und "
+					},
+					{
+						"type": "text",
+						"text": "Weltliche Vokalmusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (B) wurden aus dem Grasberger-Verzeichnis übernommen, wohingegen die Kategorien "
+					},
+					{
+						"type": "text",
+						"text": "Orchesterwerke",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " – aufgespalten in "
+					},
+					{
+						"type": "text",
+						"text": "Symphonien",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und "
+					},
+					{
+						"type": "text",
+						"text": "Andere Orchesterwerke – Kammermusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "Bläsermusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "Klavierstücke",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und "
+					},
+					{
+						"type": "text",
+						"text": "Orgelwerke",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in der übergeordneten Gruppe "
+					},
+					{
+						"type": "text",
+						"text": "Instrumentalmusik",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (C) zusammengefasst wurden."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Da es sich bei den als verschollen geltenden Werken lediglich um acht Werke handelt, wurde diese Kategorie nicht nochmals in Unterkategorien aufgeteilt, da die Belegstellen wie auch die vermeintlichen Werktitel eine gattungsspezifische Einordnung nur spekulativ zugelassen hätten. Bis auf die Werke WAB 135 und 227 ist die Existenz dieser Werke nur durch Sekundärliteratur, Briefe von Personen aus dem Bruckner-Umfeld oder durch mündliche Tradierung innerhalb einer Familie belegt. Im Fall von WAB 135 überliefert ein Brief Bruckners* die Existenz eines "
+					},
+					{
+						"type": "text",
+						"text": "Zigeuner-Waldliedes",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und die Annahme, dass es WAB 227 (Kyrie und Gloria) einmal gegeben hat, geht auf einen autographen Eintrag Bruckners in einer Quelle zu WAB 9 zurück. Letztendlich ließen sich im Zuge der Projektarbeit leider keine neuen, gesicherten Erkenntnisse über die Authentizität oder den Verbleib dieser Werke gewinnen."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Insgesamt findet sich in den Kategorien A–D ein Hauptteil der ursprünglichen Werke WAB 1–149 wieder. Neue Werke wurden entsprechend ihrer gattungsspezifischen Eigenheiten eingeordnet."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Kategorien E–K"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Quellen, die in den Kategorien E–K eingeordnet wurden, bilden ein in höchstem Maße disparates und heterogenes Quellenkorpus. Dabei handelt es sich nicht um vollständige Werke Bruckners sondern um "
+					},
+					{
+						"type": "text",
+						"text": "Skizzen, Fragmente und Entwürfe",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (E), "
+					},
+					{
+						"type": "text",
+						"text": "Studien und analytische Arbeiten",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (F), "
+					},
+					{
+						"type": "text",
+						"text": "Bearbeitungen",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und "
+					},
+					{
+						"type": "text",
+						"text": "Abschriften von Werken fremder Komponisten",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (G und H) sowie "
+					},
+					{
+						"type": "text",
+						"text": "Incerta",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (I) und "
+					},
+					{
+						"type": "text",
+						"text": "Falsa",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (K). In der Kategorie E sind daher neben den WAB-Nummern 138–142 sowie 146 vorwiegend teils einzelne, teils zusammenhängende Skizzen und Entwürfe gelistet, die Bruckner während seines Studiums der Formenlehre bei Otto Kitzler anfertigte (siehe Sonderfall „Kitzler-Studienbuch“). Neben den Studienbüchern Bruckners finden sich in der Kategorie F auch Bruckners Handexemplare verschiedener musiktheoretischer Schriften, die im Zusammenhang mit seiner Ausbildung stehen und deren Aufnahme besonders mit Blick auf die zahlreichen handschriftlichen Kommentare von großer Bedeutung sind. Als Deposita fungieren in dieser Kategorie die WAB-Nummern 253, 254 und 259: im Falle von WAB 253 und 254 enthalten sie zumeist lose Übungs- und Notizblätter, deren Inhalt thematisch den Harmonielehre- und Kontrapunkt-Studien zugeordnet werden kann. Dahingegen beinhaltet WAB 259 eine Auflistung sämtlicher Quellen, die als Schüler-Mitschriften den von Bruckner erteilten Unterricht dokumentieren. Mit den Fugen-Fragmenten (WAB 260–262) werden hier auch Werke geführt, die in Zusammenarbeit zwischen einzelnen Schülern und Bruckner entstanden sein sollen."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Ein ähnlich disparates Bild bieten die "
+					},
+					{
+						"type": "text",
+						"text": "Abschriften von Werken anderer Komponisten",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (H), deren Quellen vorwiegend im Stiftsarchiv St. Florian aufbewahrt werden. Um hier eine möglichst hohe Transparenz zu schaffen wurden den identifizierten Werken in diesen Handschriften jeweils eine WAB-Nummer zugewiesen. Dies dient einerseits der besseren Identifizierung der Quelle und andererseits der eindeutigen Zuschreibung der Quelle zu Bruckners Werkkorpus. Diese sämtlich von Bruckner angefertigten Abschriften umfassen sowohl Partiturabschriften als auch Einzelstimmen, sowie Abschriften gesamter Werke, einzelner Werkteile wie lediglich einzelner Themen- und Motivgruppen. Eine ebenso große Streuung zeigt sich bei der gattungsspezifischen Einordnung dieser Abschriften, so dass ein Gruppieren dieser Abschriften nur teilweise möglich war und demtentsprechend eine alphabetische Sortierung vorgenommen wurde."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die in der Kategorie "
+					},
+					{
+						"type": "text",
+						"text": "Bearbeitungen",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (G) angeführten Werke stellen dagegen ein geschlosseneres Bild dar, da es sich hier um sechs Werke (WAB 263–268) handelt, die gänzlich als in sich geschlossen, die Umarbeitungen Bruckners im Gegensatz zur Vorlage dokumentieren. Mit den Kategorien "
+					},
+					{
+						"type": "text",
+						"text": "Incerta",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (I) und "
+					},
+					{
+						"type": "text",
+						"text": "Falsa",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (K) trägt die Werksystematik dem Umstand Rechnung, dass zum einen über bestimmte Kompositionen bisher kein gesicherter Forschungsstand besteht und zum anderen, dass bisherige Falschzuschreibungen wie der "
+					},
+					{
+						"type": "text",
+						"text": "Apollo-Marsch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (WAB 115), ihre Nummerierung beibehalten und somit als Werke aus dem Forschungsumfeld Bruckners erkenntlich bleiben."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Um dem Umstand Rechnung zu tragen, dass der Werkstatus der in den Kategorien E–K eingeordneten Werken nicht zweifelsfrei dem einer vollwertigen Eigenkomposition Bruckners entspricht, wird den Werknummer 230 bis 327 eine “add”-Markierung (z. B. WAB add 230) beigefügt. Trotz der Beifügung des Addendum-Vermerks wird die fortlaufende Nummerierung der Werke fortgesetzt."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Sonderfall „Kitzler-Studienbuch“"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Das sogenannte "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler-Studienbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " stellt in der Eingliederung in die Werksystematik und Erschließung als Quelle einen Sonderfall dar. Einerseits wurde die gesamte Quelle** unter der WAB-Nummer 252 im Verzeichnis katalogisiert. Andererseits wurden einzelne Kompositionsübungen, Entwürfe aber auch vollständige Lied- oder Instrumentalkompositionen als einzelne WAB-Nummer geführt. Dieses doppelte Vorgehen war notwendig, da vereinzelte Kompositionen bereits unter einer WAB-Nummer (96–99) oder einer „WAB deest“-Nummer firmierten. Eine Zurücksetzung der bereits vorhandenen Nummern hätte dem grundsätzlichen methodischen Vorgehen widersprochen, so dass die Einordnung der Werke aus dem "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler-Studienbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " bezüglich ihres Werkstatus und ihrer Eigenständigkeit nur fallweise entschieden werden konnte."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "* Harrandt, Andrea und Schneider, Otto (Hg.): Briefe von, an und über Anton Bruckner. Bd. I. 1852–1886 (= NGA XXIV/1),  2., revidierte und verbesserte Auflage Wien 2009, Brief: 630729 An August Silberstein, Wien, 41."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "** A-Wn, Mus.Hs. 44706."
+					}
+				]
+			}
+		]
+	}
+}

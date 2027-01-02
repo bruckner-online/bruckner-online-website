@@ -7,4 +7,4 @@ export const prerender = false;
 const data = await loadLexiconIndex(Astro, { category: "Person" });
 ---
 
-<LexiconIndexPage contentPath="lexikon/personen" data={data} />
+<LexiconIndexPage data={data} pageId="lexikon-personen" />

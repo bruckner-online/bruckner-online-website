@@ -1,0 +1,347 @@
+{
+	"title": "Anton Bruckner-Lexikon online: Projektbeschreibung",
+	"path": "lexikon/projekt",
+	"image": "lexikon-abkuerzungen-192bf1",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Im Jahr 1996 erschien im Residenz Verlag (Salzburg-Wien) unter dem Titel Anton Bruckner. Ein Handbuch erstmals ein umfassendes Nachschlagewerk zu Anton Bruckners Leben, Werk und Wirken. Die für das Anton Bruckner Institut Linz von Uwe Harten in Zusammenarbeit mit Renate Grasberger, Andrea Harrandt, Elisabeth Maier und Erich Wolfgang Partsch aus Anlass des 100. Todestages Bruckners herausgegebene Veröffentlichung stellte auf über 500 Seiten wissenschaftlich fundierte Information zu Bruckner erstmals übersichtlich nach Stichworten gegliedert zur Verfügung."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Ab 2007 gab es an der damaligen Kommission für Musikforschung der ÖAW Planungen, das für Forscher und Praktiker gleichermaßen konzipierte Handbuch von 1996 wesentlich erweitert und überarbeitet neu aufzulegen. Obwohl umgehend mit den Vorarbeiten begonnen wurde, konnte das Vorhaben jedoch, bedingt durch personelle Veränderungen, nicht wie geplant umgesetzt werden."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "2016 wurde das Projekt auf neue Beine gestellt, mit dem Ziel, unter Verwendung des bereits vorhandenen Materials statt einem gedruckten Handbuch ein Online-Lexikon zu realisieren. Diese Entscheidung fiel auch im Hinblick auf das 2015 realisierte bruckner-online-Portal der Abteilung Musikwissenschaft des damaligen Instituts für kunst- und musikhistorische Forschungen der ÖAW."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Das digitale Anton Bruckner-Lexikon online (ABLO) wird rund 1.000 Einträge mit zahlreichen Abbildungen und Notenbeispielen zu folgenden Kategorien rund um Anton Bruckner beinhalten:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Werke"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Personen"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Orte"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Sachbegriffe"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Mitwirkung nationaler und internationaler Bruckner-Forscher und -Experten soll hierbei eine breite Streuung (z. B. Artikel zur Bruckner-Rezeption weltweit) und hohe inhaltliche Qualität der Inhalte sicherstellen."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Projektleitung und Herausgeber",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Doz. Dr. Barbara Boisits",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at/de/acdh/institut/team/mitarbeitende/barbara-boisits"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Mag. Dr. Christian K. Fastl (bis 2025)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Mitherausgeberin",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Dr. Andrea Harrandt",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/forschung-bruckner-gesellschaft"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Redaktion",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Clemens Gubsch, M.A.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at/acdh/musikwissenschaft/mitarbeiterinnen-mitarbeiter/clemens-gubsch/"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Karoline Hochstöger BA",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at/acdh/musikwissenschaft/mitarbeiterinnen-mitarbeiter/karoline-hochstoeger"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Evelyn Szabo BA",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at/acdh/musikwissenschaft/mitarbeiterinnen-mitarbeiter/evelyn-szabo"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Technische Umsetzung",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Austrian Centre for Digital Humanities"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Mag. Daniel Schopper",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at/acdh/team/current-team/daniel-schopper"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "Dr. Peter Andorfer",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at/acdh/team/current-team/peter-andorfer"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Koordination",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Doz. Dr. Robert Klugseder",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at/acdh/musikwissenschaft/mitarbeiterinnen-mitarbeiter/robert-klugseder"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Webdevelopment und Design",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Klaus Kapsreiter"
+					}
+				]
+			}
+		]
+	}
+}

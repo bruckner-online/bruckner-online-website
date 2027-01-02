@@ -1,0 +1,29 @@
+---
+import { numberBlocks, type RichTextDocument } from "@acdh-oeaw/cms/schema";
+
+import { config } from "@/cms/config";
+import FootnoteContent from "@/components/content/footnote-content.astro";
+import FootnotesSection from "@/components/content/footnote-section.astro";
+import RichNodes from "@/components/content/rich-nodes.astro";
+import { prepareRichText } from "@/lib/content/rich-text";
+
+interface Props {
+	value: RichTextDocument;
+}
+
+const { footnote } = config.collections.pages.fields.content.inlineBlocks;
+
+const resolved = await Astro.locals.content.resolveLinks(Astro.props.value);
+const { value, blocks: footnotes } = numberBlocks(resolved, { footnote });
+---
+
+<RichNodes value={prepareRichText(value)} />
+{footnotes.length > 0 ? (
+	<FootnotesSection>
+		{footnotes.map((footnote) => (
+			<FootnoteContent count={footnote.number}>
+				<RichNodes value={prepareRichText(footnote.content)} />
+			</FootnoteContent>
+		))}
+	</FootnotesSection>
+) : null}
