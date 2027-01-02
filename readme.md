@@ -105,8 +105,13 @@ in `content/`. The schema is in `src/cms/config.ts`.
 
 Edit content at <http://localhost:3000/admin> in development, which saves changes to the filesystem,
 or at <https://www.bruckner-online.at/admin>, which commits changes to the GitHub repository.
-Publishing starts a deployment, and most pages change when it is done. Previews show drafts
-immediately.
+
+Pages with content from the CMS are rendered on request, and cached in memory
+(`src/config/cache.config.ts`). Publishing removes the pages which show the changed content from the
+cache, so changes are visible immediately. The Kopisten pages, and the imprint, are prerendered, so
+a changed navigation is only visible there after the deployment, which every publish starts. The
+Docker image includes all entries, and resized images, so the server only requests from GitHub what
+changed after the build.
 
 - The `path` of a page is its URL. Its id only identifies it in the CMS, and does not change.
 - Some paths have a route in `src/pages/`, which renders the page with this id, e.g. `kontakt`. Do
@@ -129,7 +134,8 @@ content repository:
 - Repository permission: "Contents: read and write".
 - Callback URL: `<PUBLIC_APP_BASE_URL>/api/cms/auth/callback`.
 - Webhook (optional): `<PUBLIC_APP_BASE_URL>/api/webhooks/github`, content type `application/json`,
-  subscribed to "Push". Shows changes which were pushed directly to GitHub sooner.
+  subscribed to "Push". Without it, content which is pushed to GitHub directly, instead of published
+  in the admin UI, is only visible after the deployment.
 - If the `main` branch is protected, the app must be allowed to bypass the rules, because publishing
   pushes to it directly.
 

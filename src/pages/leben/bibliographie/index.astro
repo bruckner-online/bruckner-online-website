@@ -1,8 +1,37 @@
 ---
+import RichContent from "@/components/content/rich-content.astro";
+import MainContent from "@/components/main-content.astro";
+import PageCard from "@/components/page-card.astro";
+import PageSection from "@/components/page-section.astro";
+import PageTitle from "@/components/page-title.astro";
+import { pageCache } from "@/config/cache.config";
+import { defaultLocale, type Locale } from "@/config/i18n.config";
+import Search from "@/features/bibliography/components/search.astro";
+import PageLayout from "@/layouts/page-layout.astro";
 import { getPage } from "@/lib/content/get-page";
-import BibliographyView from "@/views/bibliography-view.astro";
+
+export const prerender = false;
+
+Astro.cache.set(pageCache);
 
 const page = await getPage(Astro.locals.content, "leben-bibliographie");
+
+const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
+
+const documentTitle = page.title;
+const { title, image } = page;
 ---
 
-<BibliographyView page={page} />
+<PageLayout locale={locale} title={documentTitle}>
+	<MainContent>
+		<PageSection variant="full-height">
+			<PageCard image={image}>
+				<PageTitle>{title}</PageTitle>
+				<div>
+					<RichContent value={page.content} />
+					<Search />
+				</div>
+			</PageCard>
+		</PageSection>
+	</MainContent>
+</PageLayout>

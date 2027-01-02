@@ -23,10 +23,10 @@ const id = slugify(name);
 		{logo ? (
 			website ? (
 				<a aria-labelledby={id} class="grid w-full object-contain" href={website}>
-					<MediaImage alt="" id={logo} />
+					<MediaImage alt="" id={logo} sizes="10rem" />
 				</a>
 			) : (
-				<MediaImage alt="" class="w-full object-contain" id={logo} />
+				<MediaImage alt="" class="w-full object-contain" id={logo} sizes="10rem" />
 			)
 		) : null}
 	</div>

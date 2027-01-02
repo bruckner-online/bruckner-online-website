@@ -1,8 +1,27 @@
 ---
+import RichContent from "@/components/content/rich-content.astro";
+import { pageCache } from "@/config/cache.config";
+import { defaultLocale, type Locale } from "@/config/i18n.config";
+import LexiconLayout from "@/features/lexicon/layouts/lexicon-layout.astro";
+import PageLayout from "@/layouts/page-layout.astro";
 import { getPage } from "@/lib/content/get-page";
-import LexiconProjectView from "@/views/lexicon-project-view.astro";
+
+export const prerender = false;
+
+Astro.cache.set(pageCache);
 
 const page = await getPage(Astro.locals.content, "lexikon-projekt");
+
+const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
+
+const documentTitle = page.title;
+const { title } = page;
 ---
 
-<LexiconProjectView page={page} />
+<PageLayout locale={locale} title={documentTitle}>
+	<LexiconLayout title={title} currentPage="/lexikon/projekt">
+		<div class="prose">
+			<RichContent value={page.content} />
+		</div>
+	</LexiconLayout>
+</PageLayout>

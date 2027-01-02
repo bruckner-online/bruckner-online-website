@@ -66,7 +66,7 @@ ENV NODE_ENV=production
 # secrets are only needed at runtime, so do not pass them here. the image is public.
 RUN pnpm run build
 
-# files in the media library are part of `dist`, so the server only needs the entries.
+# the build adds files in the media library to `dist`, so the server only needs the entries.
 RUN find ./content/media -type f ! -name index.json -delete
 
 # serve
@@ -82,8 +82,9 @@ COPY --from=base --chown=node:node /app/node_modules ./node_modules
 # endpoint reads source images from the build-time absolute path to `dist/client`.
 COPY --from=build --chown=node:node /app/dist ./dist
 
-# only used when the server does not read content from github, see `CMS_STORAGE`.
+# so that only entries which changed after the build are requested from github.
 COPY --from=build --chown=node:node /app/content ./content
+COPY --chown=node:node ./src/scripts/start-server.ts ./start-server.ts
 
 # these html snippets need to be available at runtime. TODO: different folder structure
 COPY --chown=node:node ./src/edition/facs ./src/edition/facs
@@ -95,4 +96,4 @@ ENV PORT=3000
 
 EXPOSE 3000
 
-CMD [ "node", "./dist/server/entry.mjs" ]
+CMD [ "node", "./start-server.ts" ]

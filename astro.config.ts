@@ -1,3 +1,5 @@
+import { globSync, readFileSync } from "node:fs";
+
 import { cms } from "@acdh-oeaw/cms/astro";
 import node from "@astrojs/node";
 import react from "@astrojs/react";
@@ -24,6 +26,23 @@ for (const [key, value] of Object.entries(env)) {
 }
 
 const siteUrl = env.PUBLIC_APP_BASE_URL != null ? new URL(env.PUBLIC_APP_BASE_URL) : null;
+
+function getPageUrls(): Array<string> {
+	if (siteUrl == null) {
+		return [];
+	}
+
+	const paths = globSync("content/pages/*/index.json").map((file) => {
+		return (JSON.parse(readFileSync(file, "utf8")) as { path: string }).path;
+	});
+
+	return [
+		siteUrl.href,
+		...paths.map((path) => {
+			return new URL(`/${path}/`, siteUrl).href;
+		}),
+	];
+}
 
 export default defineConfig({
 	// Only routes that explicitly set cache options are stored. Each server
@@ -99,6 +118,8 @@ export default defineConfig({
 		}),
 		staticMedia(),
 		sitemap({
+			/** Only prerendered pages are included by default. Publishing starts a deployment, which updates these. */
+			customPages: getPageUrls(),
 			/** The sitemap includes all static routes, i.e. also those the cms adds. */
 			filter(page) {
 				return !/^\/admin(?:\/|$)/.test(new URL(page).pathname);

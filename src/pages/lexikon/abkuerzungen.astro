@@ -1,8 +1,29 @@
 ---
+import RichContent from "@/components/content/rich-content.astro";
+import { pageCache } from "@/config/cache.config";
+import { defaultLocale, type Locale } from "@/config/i18n.config";
+import LexiconLayout from "@/features/lexicon/layouts/lexicon-layout.astro";
+import PageLayout from "@/layouts/page-layout.astro";
 import { getPage } from "@/lib/content/get-page";
-import LexiconAbbreviationsView from "@/views/lexicon-abbreviations-view.astro";
+
+export const prerender = false;
+
+Astro.cache.set(pageCache);
 
 const page = await getPage(Astro.locals.content, "lexikon-abkuerzungen");
+
+const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
+
+const documentTitle = page.title;
+const { title } = page;
+const tablesStriped = page.stripedTables;
+const classes = `prose ${tablesStriped ? "tables-striped" : ""}`;
 ---
 
-<LexiconAbbreviationsView page={page} />
+<PageLayout locale={locale} title={documentTitle}>
+	<LexiconLayout title={title} currentPage="/lexikon/abkuerzungen">
+		<div class={classes}>
+			<RichContent value={page.content} />
+		</div>
+	</LexiconLayout>
+</PageLayout>

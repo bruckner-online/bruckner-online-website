@@ -14,6 +14,13 @@ test("should set a canonical url", async ({ createIndexPage }) => {
 	await expect(canonicalUrl).toHaveAttribute("href", String(createUrl({ baseUrl, pathname: "/" })));
 });
 
+test("should set the same canonical url with and without trailing slash", async ({ page }) => {
+	for (const pathname of ["/leben/linz", "/leben/linz/"]) {
+		await page.goto(pathname);
+		await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/leben\/linz\/$/);
+	}
+});
+
 test("should set document title on not-found page", async ({ createI18n, page }) => {
 	const i18n = await createI18n();
 	await page.goto("/unknown/");
