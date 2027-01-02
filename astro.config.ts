@@ -86,13 +86,14 @@ export default defineConfig({
 		}),
 		/** Only needed for the admin ui of the cms. All other components use solid. */
 		react({
-			include: [/\/@acdh-oeaw\/cms\/.+\.[jt]sx?$/],
+			include: [/\/@acdh-oeaw\/cms\/.+\.[jt]sx?$/, /\/src\/cms\/.+\.tsx$/],
 		}),
 		solidJs({
-			exclude: ["**/@acdh-oeaw/cms/**"],
+			exclude: ["**/@acdh-oeaw/cms/**", "**/src/cms/**"],
 		}),
 		cms({
 			brand: { name: "Bruckner Online" },
+			components: "./src/cms/editors/index.ts",
 			config: "./src/cms/config.ts",
 			server: "./src/cms/server.ts",
 		}),
