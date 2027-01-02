@@ -1,3 +1,5 @@
+import "@/cms/editors/fix-templates";
+
 import { AudioPlayerEditor, AudioPlayerPreview } from "@/cms/editors/audio-player";
 import { VideoPreview } from "@/cms/editors/video";
 
