@@ -1,21 +1,8 @@
 ---
-import { defaultLocale, type Locale } from "@/config/i18n.config";
-import LexiconLayout from "@/features/lexicon/layouts/lexicon-layout.astro";
-import PageLayout from "@/layouts/page-layout.astro";
-import { readPage } from "@/lib/content/page";
+import { getPage } from "@/lib/content/get-page";
+import LexiconProjectView from "@/views/lexicon-project-view.astro";
 
-const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
-
-const { page, Content } = await readPage("lexikon/projekt", locale);
-
-const documentTitle = page.title;
-const { title } = page;
+const page = await getPage(Astro.locals.content, "lexikon-projekt");
 ---
 
-<PageLayout locale={locale} title={documentTitle}>
-	<LexiconLayout title={title} currentPage="/lexikon/projekt">
-		<div class="prose">
-			<Content />
-		</div>
-	</LexiconLayout>
-</PageLayout>
+<LexiconProjectView page={page} />

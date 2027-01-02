@@ -1,87 +1,87 @@
 {
-  "hero": {
-    "slides": [
-      {
-        "title": "Digitales Werkverzeichnis Anton Bruckner",
-        "summary": "Datenbank mit Informationen zu Werken Anton Bruckners und zu weiteren Quellen aus dem musikalischen Nachlass",
-        "alignment": "left",
-        "image": "/assets/content/index-page/hero/slides/0/image.jpg",
-        "page": "werkverzeichnis/wab"
-      },
-      {
-        "title": "Anton Bruckner-Lexikon",
-        "summary": "Mit Informationen zu Leben und Werk des Komponisten",
-        "alignment": "right",
-        "image": "/assets/content/index-page/hero/slides/1/image.jpg",
-        "page": "lexikon"
-      },
-      {
-        "title": "Musik-Handschriften ",
-        "summary": "31.000 Farbdigitalisate in hoher Qualität von über 700 Autographen und frühen Abschriften Bruckners (zugänglich über das Werkverzeichnis)",
-        "alignment": "left",
-        "image": "/assets/content/index-page/hero/slides/2/image.jpg",
-        "page": "werkverzeichnis/wab"
-      },
-      {
-        "title": "Musik-Drucke ",
-        "summary": "5500 Farbdigitalisate aller zur Verfügung stehenden Erstausgaben und der Alten Gesamtausgabe",
-        "alignment": "right",
-        "image": "/assets/content/index-page/hero/slides/3/image.jpg",
-        "page": "drucke/erstdrucke"
-      },
-      {
-        "title": "Biographie",
-        "summary": "Zusammenstellung der wichtigsten Stationen in Bruckners Leben und zeitliche Einordung der Werke",
-        "alignment": "left",
-        "image": "/assets/content/index-page/hero/slides/4/image.jpg",
-        "page": "leben/kindheit-und-jugend"
-      },
-      {
-        "title": "Kitzler-Studienbuch",
-        "summary": "Digitale Edition und automatisierte Harmonieanalyse auf Grundlage MEI-codierter Notation.",
-        "alignment": "left",
-        "image": "/assets/content/index-page/hero/slides/5/image.jpg",
-        "page": "forschung/kitzler-studienbuch"
-      },
-      {
-        "title": "Bibliographie",
-        "summary": "Datenbank mit 9749 Literaturzitaten",
-        "alignment": "left",
-        "image": "/assets/content/index-page/hero/slides/6/image.jpg",
-        "page": "leben/bibliographie"
-      },
-      {
-        "title": "Anton Bruckner Chronologie Datenbank",
-        "summary": "von Franz Scheder",
-        "alignment": "right",
-        "image": "/assets/content/index-page/hero/slides/7/image.jpg",
-        "page": "forschung/chronologie-datenbank"
-      },
-      {
-        "title": "Gedrucktes Werkverzeichnis",
-        "summary": "hrsg. von Robert Klugseder",
-        "alignment": "right",
-        "image": "/assets/content/index-page/hero/slides/8/image.png",
-        "page": "werkverzeichnis/gedrucktes-werkverzeichnis"
-      }
-    ]
-  },
-  "quote": " Ich vermache die Originalmanuscripte meiner nachbezeichneten Compositionen: Der Symphonien, bisher acht an der Zahl – die neunte wird, so Gott will, bald vollendet werden, – der 3 großen Messen, des Quintetts, des Tedeums, des 150. Psalms und Chorwerkes Helgoland – der kais. und kön. Hofbibliothek in Wien und ersuche die k. u. k. Direction der genannten Stelle, für die Aufbewahrung dieser Manuscripte gütigst Sorge tragen zu wollen.“",
-  "links": [
-    {
-      "title": "Werkverzeichnis",
-      "summary": "Datenbank mit Informationen zu Werken Anton Bruckners und zu weiteren Quellen aus dem musikalischen Nachlass",
-      "page": "werkverzeichnis/wab"
-    },
-    {
-      "title": "ABLO",
-      "summary": "Anton Bruckner-Lexikon online mit Informationen zu Leben und Werk des Komponisten",
-      "page": "lexikon"
-    },
-    {
-      "title": "ABCD",
-      "summary": "Anton Bruckner Chronologie Datenbank der biographisch erfassten Informationen zu Leben und Werk des Komponisten",
-      "page": "forschung/chronologie-datenbank"
-    }
-  ]
+	"hero": {
+		"slides": [
+			{
+				"title": "Digitales Werkverzeichnis Anton Bruckner",
+				"summary": "Datenbank mit Informationen zu Werken Anton Bruckners und zu weiteren Quellen aus dem musikalischen Nachlass",
+				"alignment": "left",
+				"image": "startseite-1-824dc1",
+				"page": "werkverzeichnis-wab"
+			},
+			{
+				"title": "Anton Bruckner-Lexikon",
+				"summary": "Mit Informationen zu Leben und Werk des Komponisten",
+				"alignment": "right",
+				"image": "startseite-2-438e8d",
+				"page": "lexikon"
+			},
+			{
+				"title": "Musik-Handschriften",
+				"summary": "31.000 Farbdigitalisate in hoher Qualität von über 700 Autographen und frühen Abschriften Bruckners (zugänglich über das Werkverzeichnis)",
+				"alignment": "left",
+				"image": "startseite-3-d7b511",
+				"page": "werkverzeichnis-wab"
+			},
+			{
+				"title": "Musik-Drucke",
+				"summary": "5500 Farbdigitalisate aller zur Verfügung stehenden Erstausgaben und der Alten Gesamtausgabe",
+				"alignment": "right",
+				"image": "startseite-4-7574f9",
+				"page": "drucke-erstdrucke"
+			},
+			{
+				"title": "Biographie",
+				"summary": "Zusammenstellung der wichtigsten Stationen in Bruckners Leben und zeitliche Einordung der Werke",
+				"alignment": "left",
+				"image": "startseite-5-e459a7",
+				"page": "leben-kindheit-und-jugend"
+			},
+			{
+				"title": "Kitzler-Studienbuch",
+				"summary": "Digitale Edition und automatisierte Harmonieanalyse auf Grundlage MEI-codierter Notation.",
+				"alignment": "left",
+				"image": "startseite-6-fe7cd6",
+				"page": "forschung-kitzler-studienbuch"
+			},
+			{
+				"title": "Bibliographie",
+				"summary": "Datenbank mit 9749 Literaturzitaten",
+				"alignment": "left",
+				"image": "startseite-7-32dc73",
+				"page": "leben-bibliographie"
+			},
+			{
+				"title": "Anton Bruckner Chronologie Datenbank",
+				"summary": "von Franz Scheder",
+				"alignment": "right",
+				"image": "startseite-1-824dc1",
+				"page": "forschung-chronologie-datenbank"
+			},
+			{
+				"title": "Gedrucktes Werkverzeichnis",
+				"summary": "hrsg. von Robert Klugseder",
+				"alignment": "right",
+				"image": "startseite-9-61ce56",
+				"page": "werkverzeichnis-gedrucktes-werkverzeichnis"
+			}
+		]
+	},
+	"quote": "Ich vermache die Originalmanuscripte meiner nachbezeichneten Compositionen: Der Symphonien, bisher acht an der Zahl – die neunte wird, so Gott will, bald vollendet werden, – der 3 großen Messen, des Quintetts, des Tedeums, des 150. Psalms und Chorwerkes Helgoland – der kais. und kön. Hofbibliothek in Wien und ersuche die k. u. k. Direction der genannten Stelle, für die Aufbewahrung dieser Manuscripte gütigst Sorge tragen zu wollen.“",
+	"links": [
+		{
+			"title": "Werkverzeichnis",
+			"summary": "Datenbank mit Informationen zu Werken Anton Bruckners und zu weiteren Quellen aus dem musikalischen Nachlass",
+			"page": "werkverzeichnis-wab"
+		},
+		{
+			"title": "ABLO",
+			"summary": "Anton Bruckner-Lexikon online mit Informationen zu Leben und Werk des Komponisten",
+			"page": "lexikon"
+		},
+		{
+			"title": "ABCD",
+			"summary": "Anton Bruckner Chronologie Datenbank der biographisch erfassten Informationen zu Leben und Werk des Komponisten",
+			"page": "forschung-chronologie-datenbank"
+		}
+	]
 }

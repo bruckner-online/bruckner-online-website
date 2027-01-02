@@ -7,7 +7,7 @@ import LexiconUnavailable from "@/features/lexicon/components/lexicon-unavailabl
 import LexiconLayout from "@/features/lexicon/layouts/lexicon-layout.astro";
 import { parseLexiconPagination } from "@/features/lexicon/query";
 import PageLayout from "@/layouts/page-layout.astro";
-import { reader } from "@/lib/content/reader";
+import { getPage } from "@/lib/content/get-page";
 import { createI18n } from "@/lib/i18n";
 
 export const prerender = false;
@@ -18,7 +18,7 @@ assert(id, "Missing id.");
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
 const { t } = await createI18n(locale);
 
-const page = await reader().collections.pages.readOrThrow("lexikon/autorinnen");
+const page = await getPage(Astro.locals.content, "lexikon-autorinnen");
 
 const { start } = parseLexiconPagination(Astro.url.searchParams);
 

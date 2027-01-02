@@ -1,10 +1,9 @@
 ---
 import { Icon } from "astro-icon/components";
-import { Image } from "astro:assets";
 
+import MediaImage from "@/components/media-image.astro";
 import { defaultLocale, type Locale } from "@/config/i18n.config";
 import { generateUniqueId } from "@/lib/generate-unique-id";
-import { getImageImport } from "@/lib/get-image-import";
 import { createI18n } from "@/lib/i18n";
 
 interface Props {
@@ -13,8 +12,9 @@ interface Props {
 		title: string;
 		summary: string;
 		alignment: "left" | "right";
+		/** Id of the image in the media library. */
 		image: string;
-		page: string;
+		href?: string;
 	}>;
 }
 
@@ -98,7 +98,7 @@ const { t } = await createI18n((Astro.currentLocale as Locale | undefined) ?? de
 					right: "md:right-0",
 				};
 
-				const href = `/${slide.page}`;
+				const { href } = slide;
 
 				return (
 					<div
@@ -117,13 +117,13 @@ const { t } = await createI18n((Astro.currentLocale as Locale | undefined) ?? de
 							aria-label={slide.title}
 							href={href}
 						>
-							<Image
+							<MediaImage
 								alt=""
 								class="size-full object-cover"
 								fetchpriority={index === 0 ? "high" : undefined}
 								loading={index === 0 ? "eager" : undefined}
 								sizes={sizes}
-								src={getImageImport(slide.image)}
+								id={slide.image}
 								widths={widths}
 							/>
 						</a>
@@ -157,17 +157,17 @@ const { t } = await createI18n((Astro.currentLocale as Locale | undefined) ?? de
 	{featured && (
 		<section aria-label={title} class="grid gap-y-4" data-carousel-fallback>
 			<a
-				href={`/${featured.page}`}
+				href={featured.href}
 				aria-labelledby={`${id}-featured-title`}
 				aria-describedby={`${id}-featured-summary`}
 				class="block bg-white text-neutral-800 shadow-lg"
 			>
-				<Image
+				<MediaImage
 					alt=""
 					class="aspect-[2.125] w-full object-cover"
 					loading="eager"
 					sizes={sizes}
-					src={getImageImport(featured.image)}
+					id={featured.image}
 					widths={widths}
 				/>
 				<div class="grid gap-y-2 p-6">
@@ -183,7 +183,7 @@ const { t } = await createI18n((Astro.currentLocale as Locale | undefined) ?? de
 					<ul class="grid list-disc gap-y-2 ps-5" role="list">
 						{otherSlides.map((slide) => (
 							<li>
-								<a class="underline hover:text-brand-red" href={`/${slide.page}`}>
+								<a class="underline hover:text-brand-red" href={slide.href}>
 									{slide.title}
 								</a>
 							</li>

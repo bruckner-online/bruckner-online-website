@@ -1,0 +1,287 @@
+{
+	"title": "Kitzler-Studienbuch: Musikanalyse",
+	"path": "forschung/kitzler-studienbuch-musikanalyse",
+	"image": "startseite-6-fe7cd6",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die "
+					},
+					{
+						"type": "text",
+						"text": "automatisierte harmonische Analyse",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " findet in zwei Schritten statt. Zur Erkennung der Tonarten wird der sogenannte "
+					},
+					{
+						"type": "text",
+						"text": "Krumhansl-Schmuckler-Algorithmus",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", ein im Bereich der "
+					},
+					{
+						"type": "text",
+						"text": "Music Information Retrieval",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " vielfach eingesetztes mathematisches Verfahren, verwendet. Der Algorithmus basiert auf der "
+					},
+					{
+						"type": "text",
+						"text": "statistischen Auswertung der klingenden Tonhöhen",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und liefert durch den Vergleich mit Referenzwerten Wahrscheinlichkeiten zu der korrekten Tonart. Die Referenzwerte sind in sechs verschiedenen auswählbaren Profilen, die bestimmten Tönen eine "
+					},
+					{
+						"type": "text",
+						"text": "unterschiedlich starke Gewichtung",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in der Berechnung der Tonart zuweisen, eingeteilt. Vor der Anwendung der Analyse kann außerdem die "
+					},
+					{
+						"type": "text",
+						"text": "Größe des Analysesegments",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " gewählt werden, wobei das Minimum ein einzelner Takt und das Maximum die Anzahl der Takte des Musikstücks darstellt. Beispielsweise wird bei einer Segmentgröße von vier Takten jeder einzelne Takt in Verbindung mit den drei Folgetakten analysiert. Durch diese Kontextualisierung des musikalischen Inhalts können aufschlussreiche Zusammenhänge offengelegt werden."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Ergebnisse der Analyse erscheinen unter den Notensystemen je nach Segmentauswahl als "
+					},
+					{
+						"type": "text",
+						"text": "verschiedenfarbige Balken",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", die für jeweils eine Tonart stehen. Der Name der Tonart wird in einem kleinen Tooltip-Fenster angezeigt, sobald sich der Mauscursor über einem der Balken befindet. Bei mehreren verschiedenen Interpretationen einer nicht eindeutigen Stelle können auch eine Vielzahl an Balken ausgegeben werden, was meistens auf Tonartänderungen schließen lässt. Durch dieses Indiz können "
+					},
+					{
+						"type": "text",
+						"text": "Modulationen",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " schnell entdeckt werden. Auf Grundlage der herrschenden Tonart bestimmt ein auf XML-basiertes Skript die einzelnen Stufen der gleichzeitig klingenden Noten. Einen weiteren Ansatz zur Analyse bietet die "
+					},
+					{
+						"type": "text",
+						"text": "Harmonieerkennung",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", die allein auf den MEI-Daten beruht. Neben den Hauptstufen und akkordeigenen Tönen werden akkordfremde Töne wie Vorhalte, Wechselnoten und Durchgangsnoten erkannt. Dies geschieht über Algorithmen, die mit Regeln aus der "
+					},
+					{
+						"type": "text",
+						"text": "musikwissenschaftlichen Satzlehre",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " arbeiten."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Navigation"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Kitzler-Studienbuch: Digitale Edition und Musikanalyse",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Projektbeschreibung",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-projektbeschreibung"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Beschreibung der Codierung",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-codierung"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Beschreibung des Imageviewers",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-imageviewer"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Imageviewer",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://bruckner-studienbuch.acdh-dev.oeaw.ac.at/"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,19 @@
+---
+import type { RichTextDocument } from "@acdh-oeaw/cms/schema";
+
+import RichNodes from "@/components/content/rich-nodes.astro";
+
+interface Props {
+	content: RichTextDocument["content"];
+	id: string;
+	level: 2 | 3 | 4 | 5;
+}
+
+const { content, id, level } = Astro.props;
+
+const Element = `h${String(level)}` as "h2";
+---
+
+<Element id={id}>
+	<RichNodes value={content} />
+</Element>

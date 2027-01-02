@@ -1,4 +1,5 @@
 ---
+import RichContent from "@/components/content/rich-content.astro";
 import { defaultLocale, type Locale } from "@/config/i18n.config";
 import LexiconAlphabetLinks from "@/features/lexicon/components/lexicon-alphabet-links.astro";
 import LexiconAuthorsIndex from "@/features/lexicon/components/lexicon-index-authors.astro";
@@ -7,15 +8,16 @@ import LexiconIndex from "@/features/lexicon/components/lexicon-index.astro";
 import LexiconLayout from "@/features/lexicon/layouts/lexicon-layout.astro";
 import type { loadLexiconIndex } from "@/features/lexicon/load-index";
 import PageLayout from "@/layouts/page-layout.astro";
-import { readPage } from "@/lib/content/page";
+import { getPage } from "@/lib/content/get-page";
 import { createI18n } from "@/lib/i18n";
 
 interface Props {
-	contentPath: string;
+	/** Id of the page in the cms. */
+	pageId: string;
 	data: Awaited<ReturnType<typeof loadLexiconIndex>>;
 }
 
-const { contentPath, data } = Astro.props;
+const { data, pageId } = Astro.props;
 const { letter, authors, literature, articles } = data;
 
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
@@ -23,7 +25,7 @@ const { t } = await createI18n(locale);
 const errorMessage = t("SearchResults.error");
 const emptyMessage = t("SearchResults.nothing-found");
 
-const { page, Content } = await readPage(contentPath, locale);
+const page = await getPage(Astro.locals.content, pageId);
 
 const documentTitle = page.title;
 const { title } = page;
@@ -32,7 +34,7 @@ const { title } = page;
 <PageLayout locale={locale} title={documentTitle}>
 	<LexiconLayout title={title}>
 		<div class="prose">
-			<Content />
+			<RichContent value={page.content} />
 		</div>
 
 		<LexiconAlphabetLinks current={letter} />

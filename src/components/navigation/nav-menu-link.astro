@@ -4,7 +4,7 @@ import NavLink from "@/components/navigation/nav-link.astro";
 interface Props {
 	class?: string;
 	currentPage?: string;
-	href: URL | string;
+	href: URL | string | undefined;
 }
 
 const { class: className, ...rest } = Astro.props;

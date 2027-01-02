@@ -47,10 +47,6 @@ ARG PUBLIC_APP_BASE_URL
 ARG PUBLIC_BOTS
 ARG PUBLIC_GOOGLE_SITE_VERIFICATION
 ARG PUBLIC_IMPRINT_SERVICE_BASE_URL
-ARG PUBLIC_KEYSTATIC_GITHUB_APP_SLUG
-ARG PUBLIC_KEYSTATIC_GITHUB_REPO_NAME
-ARG PUBLIC_KEYSTATIC_GITHUB_REPO_OWNER
-ARG PUBLIC_KEYSTATIC_MODE
 ARG PUBLIC_MATOMO_BASE_URL
 ARG PUBLIC_MATOMO_ID
 ARG PUBLIC_REDMINE_ID
@@ -70,6 +66,9 @@ ENV NODE_ENV=production
 # secrets are only needed at runtime, so do not pass them here. the image is public.
 RUN pnpm run build
 
+# files in the media library are part of `dist`, so the server only needs the entries.
+RUN find ./content/media -type f ! -name index.json -delete
+
 # serve
 FROM node:${NODE_VERSION}-alpine AS serve
 
@@ -83,11 +82,8 @@ COPY --from=base --chown=node:node /app/node_modules ./node_modules
 # endpoint reads source images from the build-time absolute path to `dist/client`.
 COPY --from=build --chown=node:node /app/dist ./dist
 
-# these content pages need to be available at runtime, because they are not prerendered.
-COPY --chown=node:node ./content/pages/lexikon ./content/pages/lexikon
-COPY --chown=node:node ./content/pages/kontakt.mdx ./content/pages/kontakt.mdx
-COPY --chown=node:node ./content/pages/werkverzeichnis/wab.mdx ./content/pages/werkverzeichnis/wab.mdx
-COPY --chown=node:node ./content/pages/forschung/chronologie-datenbank.mdx ./content/pages/forschung/chronologie-datenbank.mdx
+# only used when the server does not read content from github, see `CMS_STORAGE`.
+COPY --from=build --chown=node:node /app/content ./content
 
 # these html snippets need to be available at runtime. TODO: different folder structure
 COPY --chown=node:node ./src/edition/facs ./src/edition/facs

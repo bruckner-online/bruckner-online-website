@@ -1,0 +1,16 @@
+---
+import type { RichTextDocument } from "@acdh-oeaw/cms/schema";
+
+import RichNodes from "@/components/content/rich-nodes.astro";
+
+interface Props {
+	content: RichTextDocument["content"];
+	href: string;
+}
+
+const { content, href } = Astro.props;
+---
+
+<a href={href}>
+	<RichNodes value={content} />
+</a>

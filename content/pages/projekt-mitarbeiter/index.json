@@ -1,0 +1,228 @@
+{
+	"title": "Mitarbeiter",
+	"path": "projekt/mitarbeiter",
+	"image": "forschung-international-39fc2f",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Abteilung Musikwissenschaft (ACDH) der Österreichischen Akademie der Wissenschaften",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "rklugs-c61dc5"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Doz. Dr. Robert Klugseder"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Projektleitung, Herausgeber, Digitalisierung und Quellenerschließung, Bildbearbeitung, Website Concept, Database Coding",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Der Musikwissenschaftler Robert Klugseder ist Initiator des Webprojekts "
+					},
+					{
+						"type": "text",
+						"text": "bruckner-online.at",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und Herausgeber des "
+					},
+					{
+						"type": "text",
+						"text": "Werkverzeichnis Anton Bruckner",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". Als Digital Humanist ist er hauptverantwortlich für das Design der Datenbanken und Benutzeroberflächen, die Digitalisierung der Handschriften und Drucke sowie für das Bildmanagement."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Redaktion Chronologie-Datenbank (ABCD)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Franz Scheder"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Technischer Support ABCD, ABLO und Werkverzeichnis"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Peter Andorfer, Matej Ďurčo, Marc Schmitz und Daniel Schopper (ACDH, DH Research and Infrastructure)"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Ehemalige Mitarbeiterinnen und Mitarbeiter"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Werkverzeichnis: Clemens Gubsch (Herausgeber dWAB seit 2025), Paul Gulewycz und Desiree Mayer."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Quellenbeschreibungen: Mirjam Kluger"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Bildnachbearbeitung: Anna König und Philipp Prückl"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Digitalisierung der Drucke, Bildnachbearbeitung und Incipiterstellung (MEI dWAB): Julia Jaklin"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Incipiterstellung (Finale dWAB): Rainer Boss"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Literaturrecherche und Datenbankpflege: Bianca Schumann"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Backend Developer: Marek Cupák und Peter Provaznik"
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Website Development"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Kapsreiter Mediendesign, Wien"
+					}
+				]
+			}
+		]
+	}
+}

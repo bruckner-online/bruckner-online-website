@@ -1,0 +1,1204 @@
+{
+	"title": "Anton Bruckner. Sämtliche Werke (Alte Gesamtausgabe)",
+	"path": "drucke/alte-gesamtausgabe",
+	"image": "drucke-alte-gesamtausgabe-e2e59c",
+	"stripedTables": true,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "von Erich Wolfgang Partsch (Artikel „Gesamtausgaben“ in "
+					},
+					{
+						"type": "text",
+						"text": "Anton Bruckner. Ein Handbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", Linz 1996, S. 175)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die komplizierte, missverständliche und an Manipulationen reiche Überlieferungsgeschichte der Werke Bruckners hat Georg Göhler 1918 pointiert zur Forderung nach einer „einwandfreien, streng wissenschaftlichen Ausgabe“ veranlasst. 1927 hob die aus bereits bestehenden Bruckner-Vereinigungen neu gegründete Internationale Bruckner-Gesellschaft in Leipzig als „wichtigste Aufgabe“ die Herausgabe des Gesamtwerkes hervor. Mittels einer „peinlich genauen, tra­ditions­geleiteten Textkritik“ sollte der „Urtext” als „Grundlage für künftige praktische Ausgaben“ entstehen. Die Leitung wurde Robert Haas als Vertreter der Öster­reichischen Nationalbibliothek gemeinsam mit Alfred Orel übertragen, den Druck übernahm statt des vorgesehenen Verlages Breitkopf & Härtel Benno Filser in Augsburg. Das war der Beginn der ersten Gesamtausgabe "
+					},
+					{
+						"type": "text",
+						"text": "Anton Bruckner. Sämtliche Werke",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (auch als "
+					},
+					{
+						"type": "text",
+						"text": "Alte Gesamtausgabe",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " [AGA] bezeichnet)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "1930 erschien der erste Band (Nr. 15) mit der "
+					},
+					{
+						"type": "text",
+						"text": "Missa solemnis in b-Moll",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und dem "
+					},
+					{
+						"type": "text",
+						"text": "Requiem in d-Moll",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in Erstdrucken. 1932 erfolgte die Auflösung des Verlags, doch die in Arbeit befindliche "
+					},
+					{
+						"type": "text",
+						"text": "Neunte Symphonie",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " lag bereits so weit vor, dass Siegmund von Hausegger mit den Münchner Philharmonikern die berühmte Gegenüberstellung von Löwe-Fassung und Originalfassung durchführen konnte. Damit wurde eine heftige Diskussion um die Fassungen ausgelöst. Als Nachfolger wurde der Musik­wissenschaftliche Verlag eigens für die weitere Herausgabe der Gesamtausgabe gegründet. Die Symphonien erschienen nun regelmäßig in Dirigier- und Studienpartituren, ergänzt durch sogenannte „Berichte“, die über die Quellenlage Auskunft geben. Nach dem Ausscheiden von Orel wurde um 1937 Leopold Nowak neuer Mitarbeiter von Haas."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Der weitere Weg der alten Gesamtausgabe erwies sich alsbald problematisch, weil sich Haas bei der "
+					},
+					{
+						"type": "text",
+						"text": "Zweiten",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und später bei der "
+					},
+					{
+						"type": "text",
+						"text": "Achten Symphonie",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " für sogenannte Mischfassungen (Vermengungen verschiedener Arbeitsstadien) entschloss. 1944 – mit dem Erscheinen der "
+					},
+					{
+						"type": "text",
+						"text": "Siebenten Symphonie",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " und der "
+					},
+					{
+						"type": "text",
+						"text": "Messe in f-Moll",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " – endete kriegsbedingt die Arbeit von Haas."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "(Bereitstellung der Abbildungen mit Erlaubnis des Musikwissenschaftlichen Verlags Wien)"
+					}
+				]
+			},
+			{
+				"type": "table",
+				"content": [
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1930",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Missa solemnis in b-Moll (Bd. 15)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA15",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Requiem in d-Moll (Bd. 15)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA15",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1934",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Neunte Symphonie (Bd. 9)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Alfred Orel"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA09",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Vier Orchesterstücke (Bd. 11)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Alfred Orel"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA11",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1935",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Erste Symphonie (Linzer und Wiener Fassung, Bd. 1)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA01",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Fünfte Symphonie (Bd. 5)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA05",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Sechste Symphonie (Bd. 6)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA06",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1936",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Vierte Symphonie (2. Fassung, Bd. 4)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA04",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1938",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Zweite Symphonie (Mischform aus 1. und 2. Fassung, Bd. 2)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA02",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1939",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Achte Symphonie (Mischform aus 1. und 2. Fassung, Bd. 8)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA13",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1940",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Messe in e-Moll (2. Fassung, Bd. 13)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas – Leopold Nowak"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA13",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "1944",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Siebte Symphonie (Bd. 7)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA07",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Messe in f-Moll (Bd. 14)"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Robert Haas"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "iconLink",
+												"attrs": {
+													"label": "Link",
+													"href": "/aga?aga=AGA14",
+													"icon": "lucide:camera"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

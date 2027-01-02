@@ -17,13 +17,13 @@ The website brings together several research services and datasets:
 
 ### Supporting services
 
-| Service                                                 | Used for                        | Configuration                                          | When                                                                                     |
-| ------------------------------------------------------- | ------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| [ACDH imprint service](https://imprint.acdh.oeaw.ac.at) | Imprint page text               | `PUBLIC_IMPRINT_SERVICE_BASE_URL`, `PUBLIC_REDMINE_ID` | Build time: `/impressum` is prerendered, so the build needs the service to be reachable. |
-| Matomo                                                  | Analytics                       | `PUBLIC_MATOMO_BASE_URL`, `PUBLIC_MATOMO_ID`           | In the browser                                                                           |
-| SMTP server                                             | Contact form delivery           | `EMAIL_SMTP_*`, `EMAIL_CONTACT_ADDRESS`                | Request time                                                                             |
-| GitHub (Keystatic)                                      | Content editing at `/keystatic` | `PUBLIC_KEYSTATIC_*`, `KEYSTATIC_*`                    | Editing only                                                                             |
-| imgproxy and S3 bucket                                  | Lexikon article images          | `IMGPROXY_*`, `S3_BUCKET_NAME`                         | In the browser. See [Lexikon images](#lexikon-images).                                   |
+| Service                                                 | Used for                                                              | Configuration                                          | When                                                                                     |
+| ------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| [ACDH imprint service](https://imprint.acdh.oeaw.ac.at) | Imprint page text                                                     | `PUBLIC_IMPRINT_SERVICE_BASE_URL`, `PUBLIC_REDMINE_ID` | Build time: `/impressum` is prerendered, so the build needs the service to be reachable. |
+| Matomo                                                  | Analytics                                                             | `PUBLIC_MATOMO_BASE_URL`, `PUBLIC_MATOMO_ID`           | In the browser                                                                           |
+| SMTP server                                             | Contact form delivery                                                 | `EMAIL_SMTP_*`, `EMAIL_CONTACT_ADDRESS`                | Request time                                                                             |
+| GitHub                                                  | Content editing at `/admin`, and content of pages rendered on request | `CMS_*`                                                | Request time. See [Content](#content).                                                   |
+| imgproxy and S3 bucket                                  | Lexikon article images                                                | `IMGPROXY_*`, `S3_BUCKET_NAME`                         | In the browser. See [Lexikon images](#lexikon-images).                                   |
 
 ### When a service is unavailable
 
@@ -37,9 +37,9 @@ The website brings together several research services and datasets:
 
 ### Embedding external pages
 
-Content pages embed external tools with `<Embed href="https://…" caption="…" />` in MDX. Set `href`,
-or the embed renders an empty frame. The external host must allow being framed: no
-`X-Frame-Options: DENY` or `SAMEORIGIN`, and no `frame-ancestors` policy that excludes this site.
+Content pages embed external tools with the "Embed" block. The external host must allow being
+framed: no `X-Frame-Options: DENY` or `SAMEORIGIN`, and no `frame-ancestors` policy that excludes
+this site.
 
 ### URLs of the previous site
 
@@ -48,12 +48,12 @@ of recreating pages:
 
 - URLs matched by pattern or query parameter (`/ABLO_<id>`, `/wab-<nnn>`, `/miradorAGA.php?AGA=`,
   `/miradorDrucke.php?WAB=`) are redirected in `src/middleware.ts`.
-- Fixed paths, including pages renamed or removed in Keystatic, are redirected in `redirects` in
+- Fixed paths, including pages moved or removed in the CMS, are redirected in `redirects` in
   `astro.config.ts`.
 
 Content links to current, relative URLs. `e2e/tests/app/legacy-urls.test.ts` covers the redirects.
-`tests/navigation.test.ts` checks that navigation entries reference existing pages, since renaming a
-page in Keystatic does not update them.
+Links, and navigation entries, which reference a page in the CMS follow when its path changes, but
+links from other websites need a redirect.
 
 ## Source layout
 
@@ -97,6 +97,61 @@ pnpm dev
 ```
 
 The website runs at <http://localhost:3000>.
+
+## Content
+
+Content is managed with [`@acdh-oeaw/cms`](https://github.com/acdh-oeaw/cms), and is stored as JSON
+in `content/`. The schema is in `src/cms/config.ts`.
+
+Edit content at <http://localhost:3000/admin> in development, which saves changes to the filesystem,
+or at <https://www.bruckner-online.at/admin>, which commits changes to the GitHub repository.
+Publishing starts a deployment, and most pages change when it is done. Previews show drafts
+immediately.
+
+- The `path` of a page is its URL. Its id only identifies it in the CMS, and does not change.
+- Some paths have a route in `src/pages/`, which renders the page with this id, e.g. `kontakt`. Do
+  not change these paths, or delete these pages. The list is in `src/lib/content/has-route.ts`.
+- Images and files are in `content/media`. Use an existing file from the media library instead of
+  uploading it again.
+
+Validate all content, including links and references:
+
+```sh
+pnpm content:check
+```
+
+### Setting up the deployed admin UI
+
+The build needs no credentials. The deployed server needs a
+[GitHub App](https://docs.github.com/en/apps/creating-github-apps), which is installed in the
+content repository:
+
+- Repository permission: "Contents: read and write".
+- Callback URL: `<PUBLIC_APP_BASE_URL>/api/cms/auth/callback`.
+- Webhook (optional): `<PUBLIC_APP_BASE_URL>/api/webhooks/github`, content type `application/json`,
+  subscribed to "Push". Shows changes which were pushed directly to GitHub sooner.
+- If the `main` branch is protected, the app must be allowed to bypass the rules, because publishing
+  pushes to it directly.
+
+The server needs these environment variables at runtime:
+
+- `CMS_STORAGE`: `github`. Without it, the server shows the content of the Docker image, and nobody
+  can sign in.
+- `CMS_GITHUB_REPOSITORY`: `bruckner-online/bruckner-online-website`.
+- `CMS_GITHUB_BRANCH` (optional): the branch with the published content, defaults to `main`.
+- `CMS_GITHUB_APP_ID`, `CMS_GITHUB_APP_INSTALLATION_ID`, `CMS_GITHUB_APP_PRIVATE_KEY`. The private
+  key is the content of the `.pem` file, including line breaks.
+- `CMS_GITHUB_CLIENT_ID`, `CMS_GITHUB_CLIENT_SECRET`.
+- `CMS_GITHUB_WEBHOOK_SECRET` (optional): only with the webhook.
+- `CMS_SESSION_SECRET`: at least 32 random characters.
+
+The deployment passes GitHub Actions secrets and variables to the server when their name has the
+prefix `K8S_SECRET_`, e.g. `K8S_SECRET_CMS_STORAGE`. `CMS_STORAGE` and `CMS_GITHUB_REPOSITORY` must
+be variables, not secrets: GitHub removes job outputs which contain the value of a secret, e.g. the
+name of the Docker image.
+
+Users with the "maintain" or "admin" role in the repository can publish. Users with the "write" role
+can only save drafts.
 
 ## Kopisten edition data
 
@@ -218,12 +273,13 @@ pnpm start
 
 ## Validation
 
-Run formatting, lint, and type checks:
+Run formatting, lint, type, and content checks:
 
 ```sh
 pnpm format:check
 pnpm lint:check
 pnpm types:check
+pnpm content:check
 ```
 
 Unit tests use fixture responses and do not require external services:

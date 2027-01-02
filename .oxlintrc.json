@@ -387,12 +387,7 @@
 	},
 	"overrides": [
 		{
-			"files": [
-				"keystatic.config.tsx",
-				"**/content/**/*.{ts,tsx}",
-				"**/keystatic/**/*.{ts,tsx}",
-				"src/components/logo.tsx"
-			],
+			"files": ["src/cms/**/*.tsx"],
 			"plugins": ["react", "jsx-a11y"],
 			"rules": {
 				"jsx-a11y/alt-text": "error",
@@ -557,8 +552,7 @@
 				"jsx-a11y/role-supports-aria-props": "error",
 				"jsx-a11y/scope": "error",
 				"jsx-a11y/tabindex-no-positive": "error"
-			},
-			"excludeFiles": ["**/content/**", "**/keystatic/**", "src/components/logo.tsx"]
+			}
 		},
 		{
 			"files": ["e2e/**/*.{ts,tsx}"],

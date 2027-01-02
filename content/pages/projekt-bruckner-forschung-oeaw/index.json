@@ -1,0 +1,233 @@
+{
+	"title": "Bruckner Forschung (ÖAW)",
+	"path": "projekt/bruckner-forschung-oeaw",
+	"image": "forschung-international-39fc2f",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die Bruckner-Forschung hat an der ÖAW eine lange Tradition. Seit 1978 neben Linz als zweite Arbeitsstelle Teil des Anton Bruckner Instituts Linz (ABIL), kam es 2007 seitens der ÖAW zu einer selbständigen Neugründung. Schwerpunkte sind Grundlagenforschung und Dokumentation (z. B. elektronische Bibliographie seit 2000), Publikationen sowie fallweise Veranstaltung von Workshops und Tagungen. Eine Spezialbibliothek und ein großes Archiv stellen die notwendige Infrastruktur dar."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Als langjährige Forschungsvorhaben konnten sowohl das "
+					},
+					{
+						"type": "text",
+						"text": "Anton Bruckner-Lexikon online",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/lexikon"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (ABLO) als auch das "
+					},
+					{
+						"type": "text",
+						"text": "Digitale Werkverzeichnis Anton Bruckner",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/werkverzeichnis-wab"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (WAB) erfolgreich abgeschlossen und über die Forschungsplattform "
+					},
+					{
+						"type": "text",
+						"text": "www.bruckner-online.at",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.bruckner-online.at/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " online gestellt werden. Ersteres – nach dem tragischen Tod von Dr. Erich Wolfgang Partsch im Dezember 2014 neu ausgerichtet – stellt eine Erweiterung und Aktualisierung des 1996 von Uwe Harten herausgegebenen Nachschlagewerks „Anton Bruckner. Ein Handbuch“ dar. Das unter Mitwirkung zahlreicher internationaler Expert/inn/en erstellte Lexikon umfasst Personen, Orte, Sachbegriffe sowie sämtliche Kompositionen in über 1.000 Einträgen mit zahlreichen Abbildungen und Notenbeispielen. Im Bereich „Rezeption“ wird es dank ausländischer Mitarbeiter/innen erstmals gelingen, geographisch breit gestreute Texte veröffentlichen zu können (z. B. Mittel- und Südamerika, China, Israel, Baltikum usw.). Die Projektleitung hatte Dr. Christian K. Fastl übernommen, der sich mit Dr. Andrea Harrandt die Herausgabe des Lexikons teilte. Seit 2025 wird das ABLO von Doz. Dr. Barbara Boisits geleitet. Für die technische Umsetzung ist das "
+					},
+					{
+						"type": "text",
+						"text": "Austrian Centre for Digital Humanities",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at/acdh"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " verantwortlich."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Die 2020 abgeschlossene Neubearbeitung des Werkverzeichnisses unter Leitung von Robert Klugseder (Erstausgabe 1977) entspricht in seiner Informationsfülle modernen Standards. Synergien bestehen neben dem ABLO zur Forschungsplattform "
+					},
+					{
+						"type": "text",
+						"text": "www.bruckner-online.at",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", die eine Präsentation sämtlicher Autographe und relevanter zeitgenössischer Abschriften samt philologischen Kommentaren, Abbildungen der Erstdrucke und der Alten Gesamtausgabe sowie eine umfassende Bibliographie enthält. Sukzessive sollen Ikonographie, Topographie u. a. in diesen umfassenden Datenpool integriert werden. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Als Digital Humanities-Projekt der Abteilung Musikwissenschaft wurde unlängst "
+					},
+					{
+						"type": "text",
+						"text": "Die Wiener Kopisten der Werke Anton Bruckners",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (Paul Hawkshaw und Clemens Gubsch) abgeschlossen. Bereits 2017–2019 konnte das sog. "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler Studienbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " – ein umfangreiches Dokument zur musikalischen Ausbildung und den Kompositionsstudien des Komponisten mit den Techniken der "
+					},
+					{
+						"type": "text",
+						"text": "Music Encoding Initiative",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (MEI) digital kodiert werden (Leitung: Robert Klugseder). Im Jahr 2023 wurde die umfangreiche Datensammlung "
+					},
+					{
+						"type": "text",
+						"text": "Anton Bruckner Chronologie Datenbank",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (ABCD) von Franz Scheder in technischer Hinsicht auf den neuesten Stand gebracht und in "
+					},
+					{
+						"type": "text",
+						"text": "www.bruckner-online.at",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "/"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " integriert."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Mit dem Band „Anton Bruckners Wiener Jahre“ wurde 2009 die neue Reihe "
+					},
+					{
+						"type": "text",
+						"text": "Wiener Bruckner-Studien",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.mwv.at/TextBuecher/wiener_studien.htm"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " begründet. Mit einem breiten Themenspektrum und unter Mitarbeit ausländischer Brucknerforscher/innen liegen derzeit zehn Bände vor. Innerhalb dieser Publikationsreihe wurden auch die umfangreichen Archivbestände des Stiftes St. Florian durch Dr. Elisabeth Maier und Renate Grasberger inventarisiert; der dritte und letzte Teilband dieses Katalogs konnte 2019 erscheinen."
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,430 @@
+{
+	"links": [
+		{
+			"id": "section-1",
+			"type": "menu",
+			"data": {
+				"label": "Projekt",
+				"links": [
+					{
+						"id": "section-2",
+						"type": "page",
+						"data": {
+							"label": "Mitarbeiter",
+							"page": "projekt-mitarbeiter"
+						}
+					},
+					{
+						"id": "section-3",
+						"type": "page",
+						"data": {
+							"label": "Beschreibung",
+							"page": "projekt-projektbeschreibung"
+						}
+					},
+					{
+						"id": "section-4",
+						"type": "page",
+						"data": {
+							"label": "Bruckner-Forschung (ÖAW)",
+							"page": "projekt-bruckner-forschung-oeaw"
+						}
+					}
+				]
+			}
+		},
+		{
+			"id": "section-5",
+			"type": "menu",
+			"data": {
+				"label": "Bruckner",
+				"links": [
+					{
+						"id": "section-6",
+						"type": "section",
+						"data": {
+							"label": "Leben",
+							"links": [
+								{
+									"id": "section-7",
+									"type": "page",
+									"data": {
+										"label": "Kindheit und Jugend (1824-1845)",
+										"page": "leben-kindheit-und-jugend"
+									}
+								},
+								{
+									"id": "section-8",
+									"type": "page",
+									"data": {
+										"label": "St. Florian (1845-1855)",
+										"page": "leben-st-florian"
+									}
+								},
+								{
+									"id": "section-9",
+									"type": "page",
+									"data": {
+										"label": "Linz (1856-1868)",
+										"page": "leben-linz"
+									}
+								},
+								{
+									"id": "section-10",
+									"type": "page",
+									"data": {
+										"label": "Wien I (1868-1877)",
+										"page": "leben-wien-i"
+									}
+								},
+								{
+									"id": "section-11",
+									"type": "page",
+									"data": {
+										"label": "Wien II (1878-1889)",
+										"page": "leben-wien-ii"
+									}
+								},
+								{
+									"id": "section-12",
+									"type": "page",
+									"data": {
+										"label": "Wien III (1890-1896)",
+										"page": "leben-wien-iii"
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "section-13",
+						"type": "page",
+						"data": {
+							"label": "Bibliographie",
+							"page": "leben-bibliographie"
+						}
+					}
+				]
+			}
+		},
+		{
+			"id": "section-14",
+			"type": "menu",
+			"data": {
+				"label": "Werkverzeichnis",
+				"links": [
+					{
+						"id": "section-15",
+						"type": "page",
+						"data": {
+							"label": "Vorwort",
+							"page": "werkverzeichnis-vorwort"
+						}
+					},
+					{
+						"id": "section-16",
+						"type": "page",
+						"data": {
+							"label": "Werkverzeichnis",
+							"page": "werkverzeichnis-wab"
+						}
+					},
+					{
+						"id": "section-17",
+						"type": "page",
+						"data": {
+							"label": "Gedrucktes Werkverzeichnis",
+							"page": "werkverzeichnis-gedrucktes-werkverzeichnis"
+						}
+					},
+					{
+						"id": "section-18",
+						"type": "page",
+						"data": {
+							"label": "Werkübersicht",
+							"page": "werkverzeichnis-werkuebersicht"
+						}
+					},
+					{
+						"id": "section-19",
+						"type": "page",
+						"data": {
+							"label": "Werksystematik",
+							"page": "werkverzeichnis-werksystematik"
+						}
+					},
+					{
+						"id": "section-20",
+						"type": "page",
+						"data": {
+							"label": "WAB-Konkordanz",
+							"page": "werkverzeichnis-wab-konkordanz"
+						}
+					},
+					{
+						"id": "section-21",
+						"type": "page",
+						"data": {
+							"label": "Werkeinträge / Quellenbeschreibungen",
+							"page": "werkverzeichnis-werkeintraege-quellenbeschreibungen"
+						}
+					},
+					{
+						"id": "section-22",
+						"type": "page",
+						"data": {
+							"label": "Aufbewahrungsorte",
+							"page": "werkverzeichnis-aufbewahrungsorte"
+						}
+					},
+					{
+						"id": "section-23",
+						"type": "page",
+						"data": {
+							"label": "Abkürzungen",
+							"page": "werkverzeichnis-abkuerzungen"
+						}
+					}
+				]
+			}
+		},
+		{
+			"id": "section-24",
+			"type": "menu",
+			"data": {
+				"label": "Drucke",
+				"links": [
+					{
+						"id": "section-25",
+						"type": "section",
+						"data": {
+							"label": "Erstdrucke (Erstveröffentlichungen)",
+							"links": [
+								{
+									"id": "section-26",
+									"type": "page",
+									"data": {
+										"label": "Erstdrucke",
+										"page": "drucke-erstdrucke"
+									}
+								},
+								{
+									"id": "section-27",
+									"type": "page",
+									"data": {
+										"label": "Digitalisate",
+										"page": "drucke-erstdrucke-digitalisate"
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "section-28",
+						"type": "section",
+						"data": {
+							"label": "Gesamtausgaben",
+							"links": [
+								{
+									"id": "section-29",
+									"type": "page",
+									"data": {
+										"label": "Anton Bruckner. Sämtliche Werke (AGA)",
+										"page": "drucke-alte-gesamtausgabe"
+									}
+								},
+								{
+									"id": "section-30",
+									"type": "page",
+									"data": {
+										"label": "Anton Bruckner Gesamtausgabe (NGA)",
+										"page": "drucke-gesamtausgabe"
+									}
+								},
+								{
+									"id": "section-31",
+									"type": "link",
+									"data": {
+										"label": "Neue Anton Bruckner Gesamtausgabe",
+										"href": "https://www.mwv.at/content/seite/NeueAntonBrucknerGesamtausgabeab2016/"
+									}
+								},
+								{
+									"id": "section-32",
+									"type": "link",
+									"data": {
+										"label": "Anton Bruckner Urtext Gesamtausgabe",
+										"href": "https://hermann.eu/home/label/BEW"
+									}
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		{
+			"id": "section-33",
+			"type": "menu",
+			"data": {
+				"label": "Forschung",
+				"links": [
+					{
+						"id": "section-34",
+						"type": "section",
+						"data": {
+							"label": "Kitzler-Studienbuch",
+							"links": [
+								{
+									"id": "section-35",
+									"type": "page",
+									"data": {
+										"label": "Digitale Edition",
+										"page": "forschung-kitzler-studienbuch"
+									}
+								},
+								{
+									"id": "section-36",
+									"type": "page",
+									"data": {
+										"label": "Projekt",
+										"page": "forschung-kitzler-studienbuch-projektbeschreibung"
+									}
+								},
+								{
+									"id": "section-37",
+									"type": "page",
+									"data": {
+										"label": "Musikanalyse",
+										"page": "forschung-kitzler-studienbuch-musikanalyse"
+									}
+								},
+								{
+									"id": "section-38",
+									"type": "page",
+									"data": {
+										"label": "Beschreibung der Codierung",
+										"page": "forschung-kitzler-studienbuch-codierung"
+									}
+								},
+								{
+									"id": "section-39",
+									"type": "page",
+									"data": {
+										"label": "Beschreibung des Imageviewers",
+										"page": "forschung-kitzler-studienbuch-imageviewer"
+									}
+								},
+								{
+									"id": "section-40",
+									"type": "link",
+									"data": {
+										"label": "Imageviewer",
+										"href": "https://bruckner-studienbuch.acdh-dev.oeaw.ac.at/"
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "section-41",
+						"type": "page",
+						"data": {
+							"label": "Chronologie-Datenbank",
+							"page": "forschung-chronologie-datenbank"
+						}
+					},
+					{
+						"id": "section-42",
+						"type": "page",
+						"data": {
+							"label": "Transkriptionstool Hanschrift Bruckners",
+							"page": "forschung-transkriptionstool"
+						}
+					},
+					{
+						"id": "section-43",
+						"type": "page",
+						"data": {
+							"label": "Anton Bruckner Kopisten",
+							"page": "forschung-kopisten"
+						}
+					},
+					{
+						"id": "section-44",
+						"type": "page",
+						"data": {
+							"label": "Bruckner Forschung (ÖAW)",
+							"page": "projekt-bruckner-forschung-oeaw"
+						}
+					},
+					{
+						"id": "section-45",
+						"type": "page",
+						"data": {
+							"label": "Bruckner Forschung International",
+							"page": "forschung-international"
+						}
+					},
+					{
+						"id": "section-46",
+						"type": "page",
+						"data": {
+							"label": "Bruckner Gesellschaft",
+							"page": "forschung-bruckner-gesellschaft"
+						}
+					},
+					{
+						"id": "section-47",
+						"type": "page",
+						"data": {
+							"label": "Geschichte Dom-Musikarchiv Linz",
+							"page": "forschung-geschichte-dom-musikarchiv-linz"
+						}
+					},
+					{
+						"id": "section-48",
+						"type": "page",
+						"data": {
+							"label": "Weitere Links",
+							"page": "forschung-links"
+						}
+					}
+				]
+			}
+		},
+		{
+			"id": "section-49",
+			"type": "page",
+			"data": {
+				"label": "Lexikon",
+				"page": "lexikon"
+			}
+		},
+		{
+			"id": "section-50",
+			"type": "menu",
+			"data": {
+				"label": "Audio",
+				"links": [
+					{
+						"id": "section-51",
+						"type": "page",
+						"data": {
+							"label": "Symphonien",
+							"page": "audio-symphonien"
+						}
+					},
+					{
+						"id": "section-52",
+						"type": "page",
+						"data": {
+							"label": "Weitere Audiobeispiele",
+							"page": "audio-beispiele"
+						}
+					}
+				]
+			}
+		}
+	]
+}

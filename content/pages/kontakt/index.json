@@ -1,0 +1,14 @@
+{
+	"title": "Kontakt",
+	"path": "kontakt",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph"
+			}
+		]
+	}
+}

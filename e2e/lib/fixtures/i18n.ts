@@ -20,7 +20,7 @@ export async function createI18n(_page: Page, locale = defaultLocale): Promise<I
 	const _messages = (await import(`@/messages/${locale}.json`, { with: { type: "json" } })) as {
 		default: typeof de;
 	};
-	const metadata = await import("~/content/metadata.json", { with: { type: "json" } });
+	const metadata = await import("~/content/metadata/index.json", { with: { type: "json" } });
 	const messages = { metadata: metadata.default, ..._messages.default } as IntlMessages;
 
 	return {

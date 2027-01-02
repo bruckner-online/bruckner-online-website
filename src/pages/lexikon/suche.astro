@@ -1,4 +1,5 @@
 ---
+import RichContent from "@/components/content/rich-content.astro";
 import { defaultLocale, type Locale } from "@/config/i18n.config";
 import { lexicon, pathnames } from "@/features/lexicon/client";
 import LexiconSearchForm from "@/features/lexicon/components/lexicon-search-form.astro";
@@ -6,7 +7,7 @@ import LexiconUnavailable from "@/features/lexicon/components/lexicon-unavailabl
 import LexiconLayout from "@/features/lexicon/layouts/lexicon-layout.astro";
 import { parseLexiconSearchQuery } from "@/features/lexicon/query";
 import PageLayout from "@/layouts/page-layout.astro";
-import { readPage } from "@/lib/content/page";
+import { getPage } from "@/lib/content/get-page";
 import { createI18n } from "@/lib/i18n";
 
 export const prerender = false;
@@ -14,7 +15,7 @@ export const prerender = false;
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
 const { t } = await createI18n(locale);
 
-const { page, Content } = await readPage("lexikon/suche", locale);
+const page = await getPage(Astro.locals.content, "lexikon-suche");
 
 const documentTitle = page.title;
 const { title } = page;
@@ -28,7 +29,7 @@ const result = q.length === 0 ? null : await lexicon.search({ q, field, start, m
 <PageLayout locale={locale} title={documentTitle}>
 	<LexiconLayout title={title}>
 		<div class="prose">
-			<Content />
+			<RichContent value={page.content} />
 		</div>
 
 		<LexiconSearchForm q={q} field={field} />

@@ -1,0 +1,14 @@
+{
+	"title": "Anton Bruckner Chronologie Datenbank",
+	"path": "forschung/chronologie-datenbank",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph"
+			}
+		]
+	}
+}

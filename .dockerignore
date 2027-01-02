@@ -22,6 +22,9 @@ node_modules/
 .DS_Store
 .idea/
 
+# cms drafts in local development
+.cms/
+
 # astro
 dist/
 .astro/

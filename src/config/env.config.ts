@@ -50,6 +50,16 @@ export const env = createEnv({
 		private(environment) {
 			const schema = v.object({
 				CI: v.optional(v.pipe(v.unknown(), v.transform(Boolean), v.boolean())),
+				CMS_GITHUB_APP_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_APP_INSTALLATION_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_APP_PRIVATE_KEY: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_BRANCH: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_CLIENT_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_CLIENT_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_REPOSITORY: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_WEBHOOK_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_SESSION_SECRET: v.optional(v.pipe(v.string(), v.minLength(32))),
+				CMS_STORAGE: v.optional(v.picklist(["filesystem", "github"]), "filesystem"),
 				EMAIL_CONTACT_ADDRESS: v.pipe(v.string(), v.email()),
 				EMAIL_SMTP_PASSWORD: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				EMAIL_SMTP_PORT: v.pipe(
@@ -64,9 +74,6 @@ export const env = createEnv({
 				IMGPROXY_BASE_URL: v.optional(v.pipe(v.string(), v.url())),
 				IMGPROXY_KEY: v.optional(v.pipe(v.string(), v.hexadecimal())),
 				IMGPROXY_SALT: v.optional(v.pipe(v.string(), v.hexadecimal())),
-				KEYSTATIC_GITHUB_CLIENT_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				KEYSTATIC_GITHUB_CLIENT_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				KEYSTATIC_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				S3_BUCKET_NAME: v.optional(v.pipe(v.string(), v.nonEmpty())),
 			});
 
@@ -79,10 +86,6 @@ export const env = createEnv({
 				PUBLIC_BOTS: v.optional(v.picklist(["disabled", "enabled"]), "disabled"),
 				PUBLIC_GOOGLE_SITE_VERIFICATION: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				PUBLIC_IMPRINT_SERVICE_BASE_URL: v.pipe(v.string(), v.url()),
-				PUBLIC_KEYSTATIC_GITHUB_APP_SLUG: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				PUBLIC_KEYSTATIC_GITHUB_REPO_NAME: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				PUBLIC_KEYSTATIC_GITHUB_REPO_OWNER: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				PUBLIC_KEYSTATIC_MODE: v.optional(v.picklist(["github", "local"]), "local"),
 				PUBLIC_MATOMO_BASE_URL: v.optional(v.pipe(v.string(), v.url())),
 				PUBLIC_MATOMO_ID: v.optional(
 					v.pipe(v.string(), v.transform(Number), v.number(), v.integer(), v.minValue(1)),

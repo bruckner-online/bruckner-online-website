@@ -1,12 +1,27 @@
 ---
+import { cms } from "@/cms/server";
 import { defaultLocale, type Locale } from "@/config/i18n.config";
 import { createI18n } from "@/lib/i18n";
 
 interface Props {
+	/** Files are ids in the media library. */
 	tracks: Array<{ title: string; file: string }>;
 }
 
-const { tracks } = Astro.props;
+const files = await Astro.locals.content.entries(
+	"media",
+	Astro.props.tracks.map((track) => {
+		return track.file;
+	}),
+);
+
+const tracks = Astro.props.tracks.flatMap((track) => {
+	const file = files.find((file) => {
+		return file.id === track.file;
+	});
+
+	return file != null ? [{ title: track.title, file: cms.getMediaUrl(file.id, file.data) }] : [];
+});
 const { t } = await createI18n((Astro.currentLocale ?? defaultLocale) as Locale);
 ---
 

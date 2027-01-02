@@ -1,0 +1,45 @@
+{
+	"title": "Transkriptionstool Anton Bruckner",
+	"path": "forschung/transkriptionstool",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Automatisierte Übertragung der Kurrentschrift des Komponisten (und verwandter Schreiberhände) mit der Transkribus-Technik. Das zugrundeliegende KI-Modell wurde mit Hilfe von Studierenden des Instituts für Musikwissenschaft der Universität Wien traininert. Es besteht hier die Möglichkeit, Bilddateien von Schriftstücken mit Bruckners Handschrift hochzuladen und übertragen zu lassen."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Download Beispielseite: "
+					},
+					{
+						"type": "text",
+						"text": "Brief Bruckners vom 07.11.1895",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:media/951107-083f00"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "transkriptionsTool",
+				"attrs": {}
+			}
+		]
+	}
+}

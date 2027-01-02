@@ -1,0 +1,202 @@
+{
+	"title": "Vorwort zum Werkverzeichnis Anton Bruckner",
+	"path": "werkverzeichnis/vorwort",
+	"image": "startseite-3-d7b511",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Das "
+					},
+					{
+						"type": "text",
+						"text": "Digitale Werkverzeichnis Anton Bruckner",
+						"marks": [
+							{
+								"type": "italic"
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (WAB) versteht sich als Neuauflage, Erweiterung und Aktualisierung des von Renate Grasberger entwickelten Verzeichnisses der Werke Anton Bruckners* und wurde im Rahmen des gleichnamigen, vom FWF finanzierten Projektes erstellt. Sowohl die Nummerierung als auch die Systematisierung des Grasberger-Verzeichnisses bildeten die Ausgangslage für die Erarbeitung des neuen Werkverzeichnisses und setzen somit gleichsam ein grundsätzliches methodisches Vorgehen fest. Um bei der Verwendung der WAB-Nummern der gewachsenen Forschungstradition keinen Abbruch zu leisten, wurden die bisherige Nummerierung der WAB-Nummern beibehalten, d.h. dass die bisherigen WAB-Nummern 1–149 weitestgehend bestehen bleiben (siehe → "
+					},
+					{
+						"type": "text",
+						"text": "Konkordanz-Tabelle",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/werkverzeichnis-wab-konkordanz"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "). Auch die bisherige Systematisierung des Grasberger-Verzeichnisses wurde lediglich erweitert bzw. modifiziert und umfasst nun zehn Hauptkategorien sowie 18 Unterkategorien (siehe → "
+					},
+					{
+						"type": "text",
+						"text": "Werksystematik",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/werkverzeichnis-werksystematik"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Ausgehend von den 149 Werken, die im Grasberger-Verzeichnis gelistet sind, wurde das "
+					},
+					{
+						"type": "text",
+						"text": "Digitale Werkverzeichnis Anton Bruckner",
+						"marks": [
+							{
+								"type": "italic"
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " – auch durch die bereits geleisteten Vorarbeiten von Erich W. Partsch, Elisabeth Maier und Andrea Harrandt – auf ca. 300 Werke erweitert. Das im "
+					},
+					{
+						"type": "text",
+						"text": "Bruckner Handbuch",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " von 2010** enthaltene Werkverzeichnis von Dominique Ehrenbaum stellte ebenfalls einen neuen Informations- und Forschungsstand her. Die darin vorgenommene Neuordnung einiger Werke hinsichtlich ihrer Authentizität und Autorschaft ging mit der Auflistung 29 neuer Werke („WAB deest“) einher, deren überwiegender Teil aus dem sogenannten Kitzler-Studienbuch (siehe Sonderfall Kitzler-Studienbuch) stammt. Eine weitere Grundlage für die Erstellung des neuen Werkverzeichnisses bildeten die an der Abteilung Musikwissenschaft (ACDH) angesiedelten Projekte zur Quellen- und Werkdatenbank des Web-Archivs "
+					},
+					{
+						"type": "text",
+						"text": "bruckner-online.at",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "/"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " als auch das "
+					},
+					{
+						"type": "text",
+						"text": "Anton Bruckner-Lexikon online",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/lexikon"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (ABLO)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Kooperationspartner:"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Danish Centre for Music Editing (DCM)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.kb.dk/en/nb/dcm/"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Österreichische Nationalbibliothek",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.onb.ac.at/bibliothek/sammlungen/musik"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "* Grasberger, Renate: Werkverzeichnis Anton Bruckner (WAB) (= Publikationen des Instituts für Österreichische Musikdokumentation 7), Tutzing 1977. Im Folgenden als „Grasberger-Verzeichnis“ abgekürzt."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "** Hinrichsen, Hans-Joachim (Hg.): Bruckner Handbuch, Stuttgart 2010, 383-386."
+					}
+				]
+			}
+		]
+	}
+}

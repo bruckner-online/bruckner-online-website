@@ -1,9 +1,10 @@
 ---
+import { assert } from "@acdh-oeaw/lib";
 import { Image } from "astro:assets";
 
 import MobileNavToggle from "@/components/navigation/mobile-nav-toggle.astro";
 import MobileNav from "@/components/navigation/mobile-nav.astro";
-import { normalizeNavigation } from "@/components/navigation/model";
+import { getPageIds, normalizeNavigation } from "@/components/navigation/model";
 import NavMenuItem from "@/components/navigation/nav-menu-item.astro";
 import NavMenuLink from "@/components/navigation/nav-menu-link.astro";
 import NavMenuPopover from "@/components/navigation/nav-menu-popover.astro";
@@ -12,14 +13,20 @@ import NavMenuTrigger from "@/components/navigation/nav-menu-trigger.astro";
 import NavMenu from "@/components/navigation/nav-menu.astro";
 import Nav from "@/components/navigation/navigation.astro";
 import type { Locale } from "@/config/i18n.config";
-import type { Navigation } from "@/lib/content/types";
+import { getPaths } from "@/lib/content/get-paths";
 import { createI18n } from "@/lib/i18n";
-import navigation from "~/content/navigation.json";
 import logo from "~/public/assets/images/bruckner-online-logo.png";
 
 const { t } = await createI18n(Astro.currentLocale as Locale | undefined);
 const home = t("WebsiteHeader.links.home");
-const entries = normalizeNavigation(navigation as Navigation, Astro.url.pathname);
+
+const { content } = Astro.locals;
+const navigation = await content.singleton("navigation");
+assert(navigation, "Missing navigation.");
+const paths = await getPaths(content, getPageIds(navigation));
+/** Previews show the same page as the public website. */
+const pathname = Astro.url.pathname.replace(/^\/preview(?=\/|$)/, "");
+const entries = normalizeNavigation(navigation, pathname, paths);
 ---
 
 <header class="border-b border-brand-red bg-white text-[#333]">

@@ -1,23 +1,8 @@
 ---
-import { defaultLocale, type Locale } from "@/config/i18n.config";
-import LexiconLayout from "@/features/lexicon/layouts/lexicon-layout.astro";
-import PageLayout from "@/layouts/page-layout.astro";
-import { readPage } from "@/lib/content/page";
+import { getPage } from "@/lib/content/get-page";
+import LexiconAbbreviationsView from "@/views/lexicon-abbreviations-view.astro";
 
-const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
-
-const { page, Content } = await readPage("lexikon/abkuerzungen", locale);
-
-const documentTitle = page.title;
-const { title } = page;
-const tablesStriped = page["tables-striped"];
-const classes = `prose ${tablesStriped ? "tables-striped" : ""}`;
+const page = await getPage(Astro.locals.content, "lexikon-abkuerzungen");
 ---
 
-<PageLayout locale={locale} title={documentTitle}>
-	<LexiconLayout title={title} currentPage="/lexikon/abkuerzungen">
-		<div class={classes}>
-			<Content />
-		</div>
-	</LexiconLayout>
-</PageLayout>
+<LexiconAbbreviationsView page={page} />

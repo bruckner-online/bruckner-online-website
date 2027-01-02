@@ -1,0 +1,41 @@
+---
+/** Rich text which is already prepared by `<RichContent>`, which is for the value of a field. */
+
+import RichText from "@acdh-oeaw/cms/astro/components/rich-text.astro";
+import type { ComponentProps } from "astro/types";
+
+import AudioPlayer from "@/components/content/audio-player.astro";
+import Embed from "@/components/content/embed.astro";
+import Figure from "@/components/content/figure.astro";
+import FootnoteReference from "@/components/content/footnote-reference.astro";
+import Heading from "@/components/content/heading.astro";
+import IconLink from "@/components/content/icon-link.astro";
+import Link from "@/components/content/link.astro";
+import Organisation from "@/components/content/organisation.astro";
+import SquareMarker from "@/components/content/square-marker.astro";
+import TranskriptionsTool from "@/components/content/transkriptions-tool.astro";
+import Video from "@/components/content/video.astro";
+
+interface Props {
+	value: ComponentProps<typeof RichText>["value"];
+}
+
+const { value } = Astro.props;
+
+/** Not in a separate module, because some of these render rich text themselves, i.e. are circular imports. */
+const blocks = {
+	audioPlayer: AudioPlayer,
+	embed: Embed,
+	figure: Figure,
+	footnote: FootnoteReference,
+	iconLink: IconLink,
+	organisation: Organisation,
+	siteHeading: Heading,
+	siteLink: Link,
+	squareMarker: SquareMarker,
+	transkriptionsTool: TranskriptionsTool,
+	video: Video,
+};
+---
+
+<RichText blocks={blocks} value={value} />

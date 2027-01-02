@@ -1,0 +1,15 @@
+{
+	"title": "Anton Bruckner-Lexikon online: Abgekürzte Literatur",
+	"path": "lexikon/literatur",
+	"image": "lexikon-abkuerzungen-192bf1",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph"
+			}
+		]
+	}
+}

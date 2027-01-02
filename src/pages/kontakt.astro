@@ -1,4 +1,5 @@
 ---
+import RichContent from "@/components/content/rich-content.astro";
 import SubmitButton from "@/components/form/submit-button.astro";
 import TextAreaField from "@/components/form/text-area-field.astro";
 import TextInputField from "@/components/form/text-input-field.astro";
@@ -10,7 +11,7 @@ import { defaultLocale, type Locale } from "@/config/i18n.config";
 import { sendContactEmail } from "@/features/contact/email";
 import { type ContactSubmissionStatus, submitContact } from "@/features/contact/submission";
 import PageLayout from "@/layouts/page-layout.astro";
-import { readPage } from "@/lib/content/page";
+import { getPage } from "@/lib/content/get-page";
 import { createI18n } from "@/lib/i18n";
 
 export const prerender = false;
@@ -18,7 +19,7 @@ export const prerender = false;
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
 const { t } = await createI18n(locale);
 
-const { page, Content } = await readPage("kontakt", locale);
+const page = await getPage(Astro.locals.content, "kontakt");
 
 const documentTitle = page.title;
 const { title } = page;
@@ -37,7 +38,7 @@ const statusMessage = status === "initial" ? undefined : t(`ContactPage.form.${s
 				<PageTitle>{title}</PageTitle>
 
 				<div class="prose">
-					<Content />
+					<RichContent value={page.content} />
 				</div>
 
 				<form class="grid gap-y-6" method="post">

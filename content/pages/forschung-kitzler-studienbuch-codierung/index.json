@@ -1,0 +1,253 @@
+{
+	"title": "Kitzler-Studienbuch: Beschreibung der Codierung",
+	"path": "forschung/kitzler-studienbuch-codierung",
+	"image": "startseite-6-fe7cd6",
+	"stripedTables": false,
+	"vita": [],
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "MEI bietet durch die präzise ausgearbeiteten "
+					},
+					{
+						"type": "text",
+						"text": "Guidelines",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://music-encoding.org/guidelines/v4/content/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " eine Vielzahl an Elementen und Attributen zur exakten Codierung von musikalischen Phänomenen. Trotzdem wurden die Möglichkeiten rund um MEI im Zuge dieses Projekts getestet und ausgebaut, um vor allem für die automatisierte Harmonieanalyse und die philologischen Kommentare genaue Beschreibung in Form von Auszeichnungen („Markups“) zu ermöglichen. Das Regelwerk der MEI-Codierung, das sogenannte "
+					},
+					{
+						"type": "text",
+						"text": "MEI-Schema",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", wurde also dahingehend erweitert, dass Analyseergebnisse in die Ausgangsdaten zurückgeführt werden können, aber auch die korrekte Anzeige des Notentexts und der Annotationen gewährleistet ist. Die Zusammenarbeit mit dem Entwickler von "
+					},
+					{
+						"type": "text",
+						"text": "Verovio",
+						"marks": [
+							{
+								"type": "italic"
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", Laurent Pugin, führte zu neuen Darstellungsoptionen und zur Anzeige bisher noch nicht unterstützter MEI-Elemente."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Bei der Codierung eines komplexen Manuskripts wie dem "
+					},
+					{
+						"type": "text",
+						"text": "Kitzler-Studienbuch",
+						"marks": [
+							{
+								"type": "italic"
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " mussten einige Kompromisse eingegangen werden. Schwierigkeiten zeigten sich bei der Darstellung und Auflösung des Faulenzer-Zeichens oder von zu wiederholenden Abschnitten in lesbaren Notentext, der für die Harmonieanalyse natürlich essentiell ist. Auch das Auszeichnen der von Bruckner verwendeten Korrektur-Methoden (Rasuren, Streichungen, Überschreibungen, Tilgungen und Ergänzungen), die aufgrund des Charakters des Materials einen hohen Anteil an der Projektarbeit einnahmen, stieß insofern an seine Grenzen, da die Anzeige von "
+					},
+					{
+						"type": "text",
+						"text": "mehreren Schreibschichten",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " im Rendering – trotz einer richtigen Codierung – auf keine befriedigende Weise zu bewerkstelligen war. Durch diese technischen Rahmenbedingungen wurde auf eine Anzeige des Entstehungsprozesses der Kompositionen verzichtet und stattdessen in der Codierung eine Unterscheidung zwischen gelöschtem und ergänzten Material vorgenommen."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Da sich die meisten der Studien im Zustand von "
+					},
+					{
+						"type": "text",
+						"text": "Skizzen oder Entwürfen",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " befinden, kümmerte sich Bruckner oft wenig um ein korrektes, gut lesbares Notenbild. Von ihm gesetzte Notenköpfe ohne Hälse beispielsweise, besitzen teilweise keine eindeutige Notenlänge. Die Dauer muss demnach durch die Position im Takt und durch die Anordnung in Relation zu anderen Noten erschlossen und ergänzt werden. Eine Normalisierung und Angleichung bestimmter Eigenheiten, wie Tonlängen und fehlende Akzidenzien, wurde beim Edieren vorgenommen, um ein gewisses Maß der Lesbarkeit garantieren zu können."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Navigation"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Kitzler-Studienbuch: Digitale Edition und Musikanalyse",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Projektbeschreibung",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-projektbeschreibung"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Musikanalyse",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-musikanalyse"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Beschreibung des Imageviewers",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/forschung-kitzler-studienbuch-imageviewer"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Imageviewer",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://bruckner-studienbuch.acdh-dev.oeaw.ac.at/"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

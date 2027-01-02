@@ -1,0 +1,48 @@
+---
+import type { Page } from "@/cms/types";
+import RichContent from "@/components/content/rich-content.astro";
+import MainContent from "@/components/main-content.astro";
+import PageCard from "@/components/page-card.astro";
+import PageSection from "@/components/page-section.astro";
+import PageTitle from "@/components/page-title.astro";
+import { defaultLocale, type Locale } from "@/config/i18n.config";
+import PageLayout from "@/layouts/page-layout.astro";
+
+interface Props {
+	page: Page;
+}
+
+const { page } = Astro.props;
+
+const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
+
+const documentTitle = page.title;
+const { title, image, path, stripedTables, vita } = page;
+---
+
+<PageLayout locale={locale} title={documentTitle}>
+	<MainContent>
+		<PageSection variant="full-height">
+			<PageCard image={image}>
+				<PageTitle>{title}</PageTitle>
+				<div class:list={["leading-7", { "tables-striped": stripedTables }]} data-slug={path}>
+					<RichContent value={page.content} />
+					{vita.map((vitaEntry, idx) => {
+						const { period, description } = vitaEntry;
+						return (
+							<>
+								<div class="flex flex-col md:flex-row">
+									<div class="w-44">{period}</div>
+									<div class="flex-1">
+										<RichContent value={description} />
+									</div>
+								</div>
+								{idx < vita.length - 1 && <hr class="mb-3 mt-2 border" />}
+							</>
+						);
+					})}
+				</div>
+			</PageCard>
+		</PageSection>
+	</MainContent>
+</PageLayout>
